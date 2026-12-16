@@ -3,6 +3,7 @@
 import { useMemo, useState } from "react";
 import { Activity, ArrowRight, Bot, Check, CheckCircle2, ChevronRight, CircleHelp, Clock3, Copy, MessageCircle, PhoneCall, Send, Sparkles, Target, WandSparkles, Zap } from "lucide-react";
 import data from "@/data/copilot.json";
+import { ConnectedTabs, GlassPanel, NeonButton } from "./premium-ui";
 
 type Lead = typeof data.leadQueue[number];
 const rupees = (n:number) => "₹" + new Intl.NumberFormat("en-IN").format(n);
@@ -33,7 +34,7 @@ export default function AICopilot(){
       <div className="copilot-orb"><div className="orb-ring ring-a"/><div className="orb-ring ring-b"/><div className="orb-core"><Sparkles size={34}/></div><span className="orb-caption">DEALEROS AI</span></div>
     </section>
     <div className="copilot-insights">{data.insights.map((x,i)=><article className="glass-panel insight-card" key={x.label}><span className="insight-index">0{i+1}</span><small>{x.label}</small><b>{x.value}</b><p>{x.detail}</p></article>)}</div>
-    <div className="copilot-tabs">{(["assist","playbooks","activity"] as const).map(t=><button className={tab===t?"active":""} onClick={()=>setTab(t)} key={t}>{t==="assist"?"AI assistant":t==="playbooks"?"Playbooks":"Activity log"}<span/></button>)}</div>
+    <div className="copilot-tabs"><ConnectedTabs items={[{value:"assist",label:"AI assistant"},{value:"playbooks",label:"Playbooks"},{value:"activity",label:"Activity log"}]} value={tab} onChange={setTab}/></div>
     {tab==="assist"&&<div className="copilot-workspace">
       <section className="glass-panel lead-queue"><div className="copilot-section-head"><div><span className="section-kicker">PRIORITY QUEUE</span><h3>Opportunities to move</h3></div><span className="queue-count">{data.leadQueue.length} leads</span></div>
         {data.leadQueue.map((item,i)=><button key={item.id} className={selectedId===item.id?"queue-lead selected":"queue-lead"} onClick={()=>{setSelectedId(item.id);setDraft("");}}><span className="queue-rank">{String(i+1).padStart(2,"0")}</span><span className="queue-avatar">{item.name.split(" ").map(x=>x[0]).join("")}</span><span className="queue-person"><b>{item.name}</b><small>{item.vehicle} · {item.stage}</small><small className="queue-next">{item.nextBestAction}</small></span><span className={"priority-chip "+item.priority.toLowerCase()}>{item.priority}</span></button>)}
@@ -43,10 +44,10 @@ export default function AICopilot(){
         <div className="lead-context-grid"><div><small>INTERESTED IN</small><b>{lead.vehicle}</b></div><div><small>PIPELINE VALUE</small><b>{rupees(lead.value)}</b></div><div><small>CURRENT STAGE</small><b>{lead.stage}</b></div><div><small>LEAD OWNER</small><b>{lead.owner}</b></div></div>
         <div className="intent-card"><div className="intent-icon"><Target size={16}/></div><div><small>CUSTOMER SIGNAL</small><p>{lead.intent}</p></div></div>
         <div className="next-action"><div className="next-action-icon"><Zap size={16}/></div><div><small>RECOMMENDED NEXT BEST ACTION</small><b>{lead.nextBestAction}</b><span><Clock3 size={12}/> {lead.due} · Preferred channel: {lead.channel}</span></div></div>
-        <div className="composer-head"><div><span className="section-kicker">RESPONSE STUDIO</span><h3>Prepare a customer message</h3></div><button className="subtle-action" onClick={()=>fillTemplate()}><WandSparkles size={14}/> Generate draft</button></div>
+        <div className="composer-head"><div><span className="section-kicker">RESPONSE STUDIO</span><h3>Prepare a customer message</h3></div><NeonButton variant="secondary" onClick={()=>fillTemplate()}><WandSparkles size={14}/> Generate draft</NeonButton></div>
         <div className="template-row">{data.playbooks.map(p=><button className={templateId===p.id?"template-pill active":"template-pill"} onClick={()=>fillTemplate(p.id)} key={p.id}>{p.title}</button>)}</div>
         <textarea className="copilot-draft" value={draft} onChange={e=>setDraft(e.target.value)} placeholder="Choose a playbook or write a customer-ready response…"/>
-        <div className="composer-actions"><button className="glass-action" onClick={copyDraft} disabled={!draft.trim()}><Copy size={14}/> Copy draft</button><button className="glass-action" onClick={()=>log("Call reminder queued (simulated)")}><PhoneCall size={14}/> Queue call</button><button className="neon-action" onClick={()=>log("WhatsApp message queued (simulated)")} disabled={!draft.trim()}><MessageCircle size={14}/> Queue WhatsApp <ArrowRight size={14}/></button></div>
+        <div className="composer-actions"><NeonButton variant="secondary" onClick={copyDraft} disabled={!draft.trim()}><Copy size={14}/> Copy draft</NeonButton><NeonButton variant="secondary" onClick={()=>log("Call reminder queued (simulated)")}><PhoneCall size={14}/> Queue call</NeonButton><NeonButton onClick={()=>log("WhatsApp message queued (simulated)")} disabled={!draft.trim()}><MessageCircle size={14}/> Queue WhatsApp <ArrowRight size={14}/></NeonButton></div>
         <p className="demo-footnote"><CircleHelp size={12}/> No message is sent and no call is placed. Actions are logged locally for this demo.</p>
       </section>
     </div>}
