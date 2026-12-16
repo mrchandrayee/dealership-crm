@@ -4,7 +4,7 @@ import { Area, AreaChart, CartesianGrid, ResponsiveContainer, Tooltip, XAxis, YA
 import { Activity, ArrowDownRight, ArrowUpRight, Bell, Building2, CalendarDays, CarFront, Check, ChevronDown, ChevronLeft, ChevronRight, CircleHelp, ClipboardList, CreditCard, FileText, Gauge, Headphones, LayoutDashboard, LogOut, Menu, MessageCircle, MoreHorizontal, Plus, Search, Settings, ShieldCheck, Sparkles, Target, TrendingUp, Users, Wallet, Wrench, X, Zap, IndianRupee, Clock3, Phone, Mail, MapPin, Filter, Download, SlidersHorizontal, BriefcaseBusiness, Handshake, PackageCheck, ChartNoAxesCombined } from "lucide-react";
 import metrics from "@/data/metrics.json"; import leadsData from "@/data/leads.json"; import pipeline from "@/data/pipeline.json"; import inventory from "@/data/inventory.json"; import operations from "@/data/operations.json"; import team from "@/data/team.json"; import approvals from "@/data/approvals.json"; import rto from "@/data/rto.json"; import { useCRM } from "./crm-provider";
 import DMSShowcase from "./dms-showcase";
-import { GlassSearch, StatCard, FloatingActionDock } from "./premium-ui";
+import { GlassSearch, StatCard, FloatingActionDock, PremiumTable } from "./premium-ui";
 import AICopilot from "./ai-copilot";
 
 type Lead=typeof leadsData[number];
@@ -40,5 +40,14 @@ export default function Dashboard(){
  </div>;
 }
 function KPIIcon({i}:{i:number}){const icons=[Users,Target,CarFront,CalendarDays,IndianRupee,TrendingUp];const I=icons[i]||Activity;return <I size={17}/>;}
-function LeadTable({leads,changeStage}:{leads:Lead[];changeStage:(id:string,stage:string)=>void}){return <div className="table-wrap"><table><thead><tr><th>Customer</th><th>Interested vehicle</th><th>Lead source</th><th>Stage</th><th>Owner</th><th>Value</th><th>Priority</th></tr></thead><tbody>{leads.map(l=><tr key={l.id}><td><div className="customer-cell"><div className="avatar tiny">{l.name.split(" ").map(x=>x[0]).slice(0,2).join("")}</div><div><b>{l.name}</b><small>{l.id} · {l.phone}</small></div></div></td><td>{l.vehicle}</td><td><span className="source-tag">{l.source}</span></td><td><select className={`stage-select ${stageColors[l.stage]||"slate"}`} value={l.stage} onChange={e=>changeStage(l.id,e.target.value)}>{["New Lead","Contacted","Qualified","Test Drive","Finance","Booking","Delivered"].map(s=><option key={s}>{s}</option>)}</select></td><td>{l.owner}</td><td><b>{money(l.value)}</b></td><td><span className={`priority ${l.priority.toLowerCase()}`}>{l.priority}</span></td></tr>)}</tbody></table>{leads.length===0&&<div className="empty">No leads match your search.</div>}</div>}
+function LeadTable({leads,changeStage}:{leads:Lead[];changeStage:(id:string,stage:string)=>void}){
+ return <PremiumTable rows={leads} columns={[{key:"customer",label:"Customer"},{key:"vehicle",label:"Interested vehicle"},{key:"source",label:"Lead source"},{key:"stage",label:"Stage"},{key:"owner",label:"Owner"},{key:"value",label:"Value"},{key:"priority",label:"Priority"}]} renderCell={(l,key)=>{
+  if(key==="customer")return <div className="customer-cell"><div className="avatar tiny">{l.name.split(" ").map(x=>x[0]).slice(0,2).join("")}</div><div><b>{l.name}</b><small>{l.id} · {l.phone}</small></div></div>;
+  if(key==="source")return <span className="source-tag">{l.source}</span>;
+  if(key==="stage")return <select className={`stage-select ${stageColors[l.stage]||"slate"}`} value={l.stage} onChange={e=>changeStage(l.id,e.target.value)}>{["New Lead","Contacted","Qualified","Test Drive","Finance","Booking","Delivered"].map(x=><option key={x}>{x}</option>)}</select>;
+  if(key==="value")return <b>{money(l.value)}</b>;
+  if(key==="priority")return <span className={`priority ${l.priority.toLowerCase()}`}>{l.priority}</span>;
+  return l[key as keyof Lead] as React.ReactNode;
+ }}/>;
+}
 function DataPage({title,subtitle,rows,columns,action,actionLabel}:{title:string;subtitle:string;rows:Record<string,any>[];columns:string[];action:()=>void;actionLabel:string}){return <section className="panel page-panel"><div className="panel-head"><div><h3>{title}</h3><p>{subtitle}</p></div><button className="btn-primary small" onClick={action}><Plus size={15}/>{actionLabel}</button></div><div className="table-wrap"><table><thead><tr>{columns.map(c=><th key={c}>{c.replace(/([A-Z])/g," $1").replace(/^./,s=>s.toUpperCase())}</th>)}</tr></thead><tbody>{rows.map((r,i)=><tr key={r.id||i}>{columns.map(c=><td key={c}>{c==="status"?<span className={`status ${String(r[c]).toLowerCase().includes("approved")||String(r[c]).toLowerCase().includes("issued")||String(r[c]).toLowerCase().includes("confirmed")||String(r[c]).toLowerCase().includes("completed")?"green":"amber"}`}>{r[c]}</span>:r[c]}</td>)}</tr>)}</tbody></table></div></section>}
