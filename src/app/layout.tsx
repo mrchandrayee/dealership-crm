@@ -1,10 +1,19 @@
 import type { Metadata } from "next";
 import "./globals.css";
+import "./brand-refinements.css";
 import { CRMProvider } from "@/components/crm-provider";
+
 export const metadata: Metadata = {
-  title: "IAPFSAI | Dealership CRM Demo",
-  description: "Automotive dealership operating platform by IAPFSAI Technologies"
+  title: "IAPFSAI DealerOS | Automotive Dealership Platform",
+  description: "A connected dealership operating experience by IAPFSAI Technologies — from enquiry and test drive to booking, delivery and service."
 };
+
 export default function RootLayout({ children }: Readonly<{ children: React.ReactNode }>) {
-  return <html lang="en"><body><CRMProvider>{children}</CRMProvider></body></html>;
+  return (
+    <html lang="en">
+      <body>
+        <CRMProvider>{children}</CRMProvider>
+      </body>
+    </html>
+  );
 }
