@@ -18,7 +18,8 @@ export default defineConfig({
   },
   projects: [
     { name: "desktop-chromium", use: { ...devices["Desktop Chrome"] } },
-    { name: "mobile-pixel-7", use: { ...devices["Pixel 7"] } }
+    { name: "mobile-pixel-7", use: { ...devices["Pixel 7"] } },
+    { name: "mobile-iphone-webkit", use: { ...devices["iPhone 13"] } }
   ],
   webServer: externalBaseUrl ? undefined : {
     command: "npm run dev",
