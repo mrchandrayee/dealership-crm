@@ -1,6 +1,6 @@
 "use client";
 import {useEffect,useMemo,useState} from "react";
-import {Activity,AlertCircle,ArrowDownToLine,ArrowRight,CheckCircle2,Clock3,FileText,Flag,Monitor,Play,RefreshCw,Smartphone,Tablet,TestTube2,TriangleAlert} from "lucide-react";
+import {Activity,AlertCircle,ArrowDownToLine,ArrowRight,ArrowUpRight,CheckCircle2,Clock3,Flag,Monitor,Play,Smartphone,Tablet,TestTube2,TriangleAlert} from "lucide-react";
 
 type Result="not-run"|"passed"|"failed"|"blocked";
 type Step={id:string;title:string;expected:string;result:Result;note:string};
