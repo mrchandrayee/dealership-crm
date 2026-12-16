@@ -25,3 +25,25 @@
 @media(max-width:390px){.hero-grid h2{font-size:37px}.mini-main{padding:10px}.mini-product aside{width:35px;padding:10px}.mini-kpis{gap:4px}.mini-kpis>div{padding:7px}.mini-kpis b{font-size:13px}.accounts-summary{grid-template-columns:1fr}.integration-grid{grid-template-columns:1fr}}
 
 .voice-agent-panel{margin:0 25px 13px}.voice-agent-grid{display:grid;grid-template-columns:repeat(5,1fr);gap:8px}.voice-agent-grid>div{background:#1a1b24;border:1px solid #343540;border-radius:7px;padding:12px}.voice-wave{display:grid;place-items:center;width:25px;height:25px;border-radius:7px;background:#321a29;color:#ff7eae;font-size:18px;margin-bottom:9px}.voice-agent-grid b,.voice-agent-grid small{display:block}.voice-agent-grid b{font-size:9px}.voice-agent-grid small{font-size:7px;color:#f17aaa;margin:5px 0}.voice-agent-grid p{font-size:7px;color:#9996a2;line-height:1.5;margin:0}.call-simulator{display:flex;justify-content:space-between;align-items:center;gap:12px;margin-top:12px;padding:12px;background:#1c1720;border:1px solid #573047;border-radius:8px}.call-simulator>div>*{display:block}.call-simulator>div b{font-size:9px;margin:5px 0}.call-simulator>div small{font-size:8px;color:#a9a3b0}.call-simulator .pink-button{font-size:8px;padding:8px 10px;white-space:nowrap}@media(max-width:900px){.voice-agent-grid{grid-template-columns:repeat(2,1fr)}}@media(max-width:600px){.voice-agent-panel{margin-left:10px;margin-right:10px}.voice-agent-grid{grid-template-columns:1fr}.call-simulator{align-items:flex-start;flex-direction:column}}
+/* When the product tour is open, carry the dark reference art direction through the application shell. */
+.app-shell:has(.showcase) .sidebar{background:#08090d;border-right:1px solid #29232d}
+.app-shell:has(.showcase) .brand-mark{background:linear-gradient(135deg,#ff6ba6,#e82d79);box-shadow:0 5px 20px #f43b8833}
+.app-shell:has(.showcase) .brand small span{color:#ff6ba6}
+.app-shell:has(.showcase) .nav-item.active{background:linear-gradient(90deg,#3a1729,#21131e);color:#ff8db8;box-shadow:inset 2px 0 #f43b88}
+.app-shell:has(.showcase) .nav-item:hover{background:#21151f;color:#fff}
+.app-shell:has(.showcase) .tenant-switch{background:#17131a;border-color:#382532}
+.app-shell:has(.showcase) .tenant-icon{background:#321b2a;color:#ff8db8}
+.app-shell:has(.showcase) .ai-card{background:linear-gradient(145deg,#32172a,#17131c);border-color:#5a2d43}
+.app-shell:has(.showcase) .ai-icon{background:#51213a;color:#ff9bc1}
+.app-shell:has(.showcase) .ai-card button{color:#ff9bc1}
+.app-shell:has(.showcase) .topbar{background:#0c0d12;border-bottom-color:#292a34}
+.app-shell:has(.showcase) .crumb{color:#85828f}.app-shell:has(.showcase) .crumb b{color:#f4f0f5}
+.app-shell:has(.showcase) .top-search{background:#171820;border-color:#33343e;color:#a6a2ae}
+.app-shell:has(.showcase) .top-search input{background:transparent;color:#f2edf3}
+.app-shell:has(.showcase) .top-search kbd{background:#24242d;border-color:#393944;color:#aaa6b2}
+.app-shell:has(.showcase) .icon-btn,.app-shell:has(.showcase) .help-btn{color:#aaa6b2}
+.app-shell:has(.showcase) .top-avatar{background:#351a2b;color:#ff8db8}
+.app-shell:has(.showcase) .content:has(.showcase)>.welcome-row{display:none}
+.app-shell:has(.showcase) .content{max-width:1700px;padding-top:22px;background:#08090d}
+.app-shell:has(.showcase) .main{background:#08090d}
+.app-shell:has(.showcase) .footer{color:#777481}.app-shell:has(.showcase) .footer span:last-child{color:#9994a1}
