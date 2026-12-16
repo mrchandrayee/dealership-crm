@@ -64,6 +64,10 @@ test.describe("DealerOS customer-facing prototype", () => {
     await page.goto("/");
     await expect(page.getByRole("heading", { name: /Good evening/ })).toBeVisible();
     await expect(page.getByRole("button", { name: /Launch guided test/ }).first()).toBeVisible();
+    const layout = await page.evaluate(() => ({ viewport: document.documentElement.clientWidth, page: document.documentElement.scrollWidth, mainLeft: document.querySelector("main")?.getBoundingClientRect().left ?? -1, mainWidth: document.querySelector("main")?.getBoundingClientRect().width ?? 0 }));
+    expect(layout.page, "page must not overflow horizontally").toBeLessThanOrEqual(layout.viewport);
+    expect(layout.mainLeft, "main content must start at the mobile viewport edge").toBe(0);
+    expect(layout.mainWidth, "main content must fit the mobile viewport").toBeLessThanOrEqual(layout.viewport);
     await page.getByRole("button", { name: /Launch guided test/ }).first().click();
     await expect(page.getByRole("dialog")).toBeVisible();
     await expect(page.getByRole("dialog").getByRole("button", { name: /Start with customer journey/ })).toBeVisible();
