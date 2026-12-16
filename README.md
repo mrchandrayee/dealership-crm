@@ -381,6 +381,8 @@ Personas describe testing constraints. The in-app persona selector is not a devi
 
 ### Playwright end-to-end suite
 
+**Runtime:** Node.js 22 or newer is required for the pinned Playwright 1.66 toolchain. Install the browser binaries once per machine.
+
 The repository includes repeatable tests for:
 - Guided test navigation and lead creation.
 - Customer deal stage changes and activity history.
