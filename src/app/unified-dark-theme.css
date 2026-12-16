@@ -141,3 +141,109 @@ body{background:radial-gradient(ellipse at 78% -10%,rgba(244,59,136,.09),transpa
   .app-shell .topbar{background:rgba(12,13,19,.97)}
   .app-shell .welcome-row:after{color:#ff83b3;background:#111219;border-color:#292b36}
 }
+
+
+/* Liquid-glass navigation system inspired by the supplied dashboard video. */
+:root{
+  --glass-bg:rgba(8,13,12,.78);
+  --glass-panel:rgba(17,27,23,.62);
+  --glass-border:rgba(174,255,73,.13);
+  --glass-lime:#c7ff3d;
+  --glass-muted:#9ca99a;
+}
+.app-shell .sidebar,
+.app-shell:has(.showcase) .sidebar{
+  background:
+    radial-gradient(ellipse at 12% 0%,rgba(177,255,48,.12),transparent 36%),
+    linear-gradient(160deg,rgba(12,20,17,.88),rgba(5,9,9,.92)) !important;
+  color:#f2f7ec;
+  border-right:1px solid rgba(196,255,89,.16);
+  box-shadow:18px 0 60px rgba(0,0,0,.34),inset -1px 0 rgba(255,255,255,.035);
+  -webkit-backdrop-filter:blur(28px) saturate(145%);
+  backdrop-filter:blur(28px) saturate(145%);
+}
+.app-shell .brand-mark,
+.app-shell:has(.showcase) .brand-mark{
+  background:linear-gradient(145deg,#d5ff5a,#86c91c) !important;
+  color:#10170a;
+  border:1px solid rgba(229,255,163,.65);
+  box-shadow:0 0 26px rgba(187,255,58,.2),inset 0 1px rgba(255,255,255,.55);
+}
+.app-shell .brand b{color:#f4f8ed;letter-spacing:1.5px}
+.app-shell .brand small{color:#a6b29d}
+.app-shell .brand small span{color:var(--glass-lime)}
+.app-shell .tenant-label,.app-shell .nav-heading{
+  color:#82917e;
+  letter-spacing:1.55px;
+}
+.app-shell .tenant-switch,
+.app-shell:has(.showcase) .tenant-switch{
+  background:linear-gradient(135deg,rgba(188,255,74,.105),rgba(255,255,255,.025)) !important;
+  border:1px solid rgba(190,255,83,.18);
+  border-radius:13px;
+  color:#f4f7ef;
+  box-shadow:inset 0 1px rgba(255,255,255,.07),0 8px 22px rgba(0,0,0,.14);
+  -webkit-backdrop-filter:blur(18px);
+  backdrop-filter:blur(18px);
+}
+.app-shell .tenant-icon,
+.app-shell:has(.showcase) .tenant-icon{
+  background:rgba(192,255,72,.13) !important;
+  color:var(--glass-lime) !important;
+  border:1px solid rgba(194,255,75,.18);
+}
+.app-shell .tenant-switch b{color:#f3f6ed}
+.app-shell .tenant-switch small{color:#a0ad98}
+.app-shell .nav-item,
+.app-shell:has(.showcase) .nav-item{
+  color:#a5b0a1;
+  border:1px solid transparent;
+  border-radius:10px;
+  transition:background .2s ease,border-color .2s ease,color .2s ease,transform .2s ease;
+}
+.app-shell .nav-item:hover,
+.app-shell:has(.showcase) .nav-item:hover{
+  background:rgba(195,255,76,.075) !important;
+  border-color:rgba(195,255,76,.11);
+  color:#f3f8e9;
+  transform:translateX(2px);
+}
+.app-shell .nav-item.active,
+.app-shell:has(.showcase) .nav-item.active{
+  background:linear-gradient(100deg,rgba(188,255,57,.19),rgba(188,255,57,.055)) !important;
+  border:1px solid rgba(198,255,80,.2);
+  color:#d5ff69 !important;
+  box-shadow:inset 3px 0 #c7ff3d,0 5px 20px rgba(153,220,40,.06);
+}
+.app-shell .nav-item em{
+  background:rgba(198,255,68,.15);
+  border:1px solid rgba(198,255,68,.17);
+  color:#d7ff82;
+}
+.app-shell .ai-card,
+.app-shell:has(.showcase) .ai-card{
+  background:linear-gradient(145deg,rgba(173,236,55,.12),rgba(22,34,25,.68)) !important;
+  border:1px solid rgba(191,255,77,.19);
+  border-radius:14px;
+  box-shadow:inset 0 1px rgba(255,255,255,.07),0 12px 28px rgba(0,0,0,.18);
+  -webkit-backdrop-filter:blur(20px);
+  backdrop-filter:blur(20px);
+}
+.app-shell .ai-icon,
+.app-shell:has(.showcase) .ai-icon{
+  background:rgba(196,255,67,.14) !important;
+  color:#d2ff5b !important;
+  border:1px solid rgba(196,255,67,.2);
+}
+.app-shell .ai-card b{color:#f2f8e9}
+.app-shell .ai-card p{color:#a9b5a2}
+.app-shell .ai-card button,
+.app-shell:has(.showcase) .ai-card button{color:#d1ff5a !important}
+.app-shell .profile{border-top:1px solid rgba(205,255,162,.12)}
+.app-shell .profile b{color:#f0f5e9}
+.app-shell .profile small{color:#99a693}
+.app-shell .profile>svg{color:#a3af9c}
+.app-shell .sidebar .avatar.purple{background:rgba(194,255,67,.15);color:#d6ff72;border:1px solid rgba(194,255,67,.2)}
+@media(max-width:900px){
+  .app-shell .sidebar{box-shadow:18px 0 65px rgba(0,0,0,.6)}
+}
