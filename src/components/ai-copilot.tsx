@@ -24,13 +24,13 @@ export default function AICopilot(){
   };
   const log=(label:string)=>{
     setEvents(e=>[new Date().toLocaleTimeString("en-IN",{hour:"2-digit",minute:"2-digit"})+" · "+lead.name+" · "+label,...e]);
-    setToast(label+" — simulated in demo");
+    setToast(label+" — recorded in this preview");
     window.setTimeout(()=>setToast(""),2600);
   };
   const copyDraft=async()=>{try{await navigator.clipboard.writeText(draft);setToast("Draft copied to clipboard");}catch{setToast("Clipboard unavailable in this browser");}};
   return <div className="copilot-page">
     <section className="copilot-hero glass-panel">
-      <div className="copilot-hero-copy"><div className="copilot-kicker"><span className="neon-pulse"/> INTELLIGENCE WORKSPACE <span className="demo-chip">LOCAL DEMO</span></div><h2>Every enquiry has a <em>next best move.</em></h2><p>Prioritise customer intent, prepare thoughtful follow-ups and keep your sales team moving.</p><div className="copilot-hero-meta"><span><Bot size={14}/> Context-aware suggestions</span><span><Activity size={14}/> Sample CRM data</span></div></div>
+      <div className="copilot-hero-copy"><div className="copilot-kicker"><span className="neon-pulse"/> INTELLIGENCE WORKSPACE <span className="demo-chip">WORKSPACE PREVIEW</span></div><h2>Every enquiry has a <em>next best move.</em></h2><p>Prioritise customer intent, prepare thoughtful follow-ups and keep your sales team moving.</p><div className="copilot-hero-meta"><span><Bot size={14}/> Context-aware suggestions</span><span><Activity size={14}/> Sample CRM data</span></div></div>
       <div className="copilot-orb"><div className="orb-ring ring-a"/><div className="orb-ring ring-b"/><div className="orb-core"><Sparkles size={34}/></div><span className="orb-caption">DEALEROS AI</span></div>
     </section>
     <div className="copilot-insights">{data.insights.map((x,i)=><article className="glass-panel insight-card" key={x.label}><span className="insight-index">0{i+1}</span><small>{x.label}</small><b>{x.value}</b><p>{x.detail}</p></article>)}</div>
@@ -48,7 +48,7 @@ export default function AICopilot(){
         <div className="template-row">{data.playbooks.map(p=><button className={templateId===p.id?"template-pill active":"template-pill"} onClick={()=>fillTemplate(p.id)} key={p.id}>{p.title}</button>)}</div>
         <textarea className="copilot-draft" value={draft} onChange={e=>setDraft(e.target.value)} placeholder="Choose a playbook or write a customer-ready response…"/>
         <div className="composer-actions"><NeonButton variant="secondary" onClick={copyDraft} disabled={!draft.trim()}><Copy size={14}/> Copy draft</NeonButton><NeonButton variant="secondary" onClick={()=>log("Call reminder queued (simulated)")}><PhoneCall size={14}/> Queue call</NeonButton><NeonButton onClick={()=>log("WhatsApp message queued (simulated)")} disabled={!draft.trim()}><MessageCircle size={14}/> Queue WhatsApp <ArrowRight size={14}/></NeonButton></div>
-        <p className="demo-footnote"><CircleHelp size={12}/> No message is sent and no call is placed. Actions are logged locally for this demo.</p>
+        <p className="demo-footnote"><CircleHelp size={12}/> No message is sent and no call is placed. Actions are logged locally in this preview; no message is sent and no call is placed.</p>
       </section>
     </div>}
     {tab==="playbooks"&&<div className="playbook-grid">{data.playbooks.map(p=><article className="glass-panel playbook-card" key={p.id}><div className="playbook-icon"><WandSparkles size={17}/></div><h3>{p.title}</h3><p>{p.description}</p><button onClick={()=>{setTab("assist");fillTemplate(p.id);}}>Use this playbook <ArrowRight size={14}/></button></article>)}</div>}
