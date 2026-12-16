@@ -8,7 +8,7 @@ import DMSShowcaseTabs from "./dms-showcase-tabs";
 type Tab = "journey" | "operations" | "control" | "ai";
 const money = (n:number) => "₹" + new Intl.NumberFormat("en-IN").format(n);
 
-export default function DMSShowcase() {
+export default function DMSShowcase({ onBack }: { onBack?: () => void }) {
   const [tab,setTab] = useState<Tab>("journey");
   const [otp,setOtp] = useState(false);
   const [leadPhone,setLeadPhone] = useState("9876543210");
@@ -29,7 +29,7 @@ export default function DMSShowcase() {
     <div className="showcase-hero">
       <div className="showcase-kicker"><span className="pink-pulse"/> IAPFSAI DEALEROS <span className="showcase-sep">/</span> INTERACTIVE PRODUCT TOUR</div>
       <div className="hero-grid">
-        <div><p className="hero-overline">BUILT AROUND THE INDIAN DEALERSHIP</p><h2>Every enquiry.<br/><em>Every delivery.</em><br/>One command centre.</h2><p className="hero-copy">From the first customer call to the first free service — connect your sales floor, finance desk, insurance partners, accounts and after-sales team.</p><div className="hero-actions"><button className="pink-button" onClick={()=>setTab("journey")}>Explore the workflow <ArrowRight size={15}/></button><span className="hero-caption"><span className="pink-pulse"/> Demo workspace · Sample data</span></div></div>
+        <div><p className="hero-overline">BUILT AROUND THE INDIAN DEALERSHIP</p><h2>Every enquiry.<br/><em>Every delivery.</em><br/>One command centre.</h2><p className="hero-copy">See how a dealership platform can coordinate the journey from first enquiry to delivery and after-sales. This walkthrough uses sample records; integrations are illustrative.</p><div className="hero-actions"><button className="pink-button" onClick={()=>setTab("journey")}>Explore the workflow <ArrowRight size={15}/></button>{onBack&&<button className="tour-back-button" onClick={onBack}>Back to workspace</button>}<span className="hero-caption"><span className="pink-pulse"/> Illustrative demo · Sample data</span></div></div>
         <div className="hero-product"><div className="product-window"><div className="window-bar"><span/><span/><span/><b>SAARATHI MOTORS / OWNER VIEW</b><small>DEMO</small></div><div className="mini-product"><aside><b>SM</b><i/><i/><i/><i/><i/><i/></aside><div className="mini-main"><div className="mini-top"><span>Good evening, Nataraj</span><small>16 DEC 2026</small></div><div className="mini-kpis"><div><small>ENQUIRIES</small><b>1,264</b><em>+8.2%</em></div><div><small>BOOKINGS</small><b>142</b><em>79% target</em></div><div><small>RETAIL</small><b>118</b><em>+12.4%</em></div></div><div className="mini-chart"><div className="chart-bars">{[35,55,43,70,58,83,66,94,76,100,82,92].map((v,i)=><i key={i} style={{height:v+"%"}}/>)}</div><div className="chart-labels"><span>JUL</span><span>AUG</span><span>SEP</span><span>OCT</span><span>NOV</span><span>DEC</span></div></div><div className="mini-bottom"><div><small>SALES PIPELINE</small><b>48 active enquiries</b><div className="mini-progress"><i style={{width:"76%"}}/></div></div><div><small>APPROVAL QUEUE</small><b>03 awaiting review</b><span className="mini-tag">Needs attention</span></div></div></div></div></div><div className="hero-glow"/></div>
       </div>
       <div className="hero-proof"><span><b>08</b> lead channels</span><i/><span><b>06</b> journey stages</span><i/><span><b>07</b> access roles</span><i/><span><b>03</b> sample branches</span></div>
