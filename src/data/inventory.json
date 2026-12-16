@@ -1,0 +1,62 @@
+[
+  {
+    "id": "VH-001",
+    "model": "Nexon EV Empowered+",
+    "brand": "Tata",
+    "type": "Electric SUV",
+    "price": "₹18.40L",
+    "stock": 4,
+    "status": "In stock",
+    "color": "Intensi-Teal"
+  },
+  {
+    "id": "VH-002",
+    "model": "Creta SX(O) Turbo",
+    "brand": "Hyundai",
+    "type": "Petrol SUV",
+    "price": "₹16.75L",
+    "stock": 2,
+    "status": "Low stock",
+    "color": "Atlas White"
+  },
+  {
+    "id": "VH-003",
+    "model": "Fronx Alpha 1.0",
+    "brand": "Maruti Suzuki",
+    "type": "Compact SUV",
+    "price": "₹9.80L",
+    "stock": 8,
+    "status": "In stock",
+    "color": "Nexa Blue"
+  },
+  {
+    "id": "VH-004",
+    "model": "XUV 3XO AX7L",
+    "brand": "Mahindra",
+    "type": "Compact SUV",
+    "price": "₹12.40L",
+    "stock": 0,
+    "status": "Out of stock",
+    "color": "Everest White"
+  },
+  {
+    "id": "VH-005",
+    "model": "Seltos HTX+",
+    "brand": "Kia",
+    "type": "SUV",
+    "price": "₹15.90L",
+    "stock": 3,
+    "status": "In stock",
+    "color": "Gravity Grey"
+  },
+  {
+    "id": "VH-006",
+    "model": "Hyryder V Hybrid",
+    "brand": "Toyota",
+    "type": "Hybrid SUV",
+    "price": "₹19.20L",
+    "stock": 1,
+    "status": "Low stock",
+    "color": "Sportin Red"
+  }
+]

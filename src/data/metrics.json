@@ -1,0 +1,144 @@
+{
+  "kpis": [
+    {
+      "label": "Total enquiries",
+      "value": "1,284",
+      "change": "+18.6%",
+      "tone": "up",
+      "icon": "users"
+    },
+    {
+      "label": "Qualified leads",
+      "value": "846",
+      "change": "+12.4%",
+      "tone": "up",
+      "icon": "target"
+    },
+    {
+      "label": "Test drives",
+      "value": "186",
+      "change": "+8.2%",
+      "tone": "up",
+      "icon": "car"
+    },
+    {
+      "label": "Bookings",
+      "value": "94",
+      "change": "+14.8%",
+      "tone": "up",
+      "icon": "calendar"
+    },
+    {
+      "label": "Revenue pipeline",
+      "value": "₹2.84 Cr",
+      "change": "+9.3%",
+      "tone": "up",
+      "icon": "indian-rupee"
+    },
+    {
+      "label": "Conversion rate",
+      "value": "7.3%",
+      "change": "+1.2 pts",
+      "tone": "up",
+      "icon": "chart"
+    }
+  ],
+  "revenue": [
+    {
+      "month": "Jul",
+      "revenue": 32,
+      "target": 28
+    },
+    {
+      "month": "Aug",
+      "revenue": 38,
+      "target": 34
+    },
+    {
+      "month": "Sep",
+      "revenue": 35,
+      "target": 36
+    },
+    {
+      "month": "Oct",
+      "revenue": 48,
+      "target": 40
+    },
+    {
+      "month": "Nov",
+      "revenue": 54,
+      "target": 46
+    },
+    {
+      "month": "Dec",
+      "revenue": 62,
+      "target": 52
+    }
+  ],
+  "funnel": [
+    {
+      "stage": "New enquiries",
+      "count": 1284,
+      "pct": 100
+    },
+    {
+      "stage": "Contacted",
+      "count": 1042,
+      "pct": 81
+    },
+    {
+      "stage": "Qualified",
+      "count": 846,
+      "pct": 66
+    },
+    {
+      "stage": "Test drive",
+      "count": 186,
+      "pct": 14
+    },
+    {
+      "stage": "Booking",
+      "count": 94,
+      "pct": 7
+    },
+    {
+      "stage": "Delivered",
+      "count": 71,
+      "pct": 6
+    }
+  ],
+  "activities": [
+    {
+      "initials": "AS",
+      "name": "Ananya Sharma",
+      "action": "booked a test drive",
+      "detail": "Tata Nexon EV · Tomorrow, 11:30 AM",
+      "time": "4 min ago",
+      "color": "violet"
+    },
+    {
+      "initials": "RK",
+      "name": "Rahul Kumar",
+      "action": "submitted loan documents",
+      "detail": "Booking #SM-2026-094 · HDFC Bank",
+      "time": "18 min ago",
+      "color": "blue"
+    },
+    {
+      "initials": "MP",
+      "name": "Meera Patel",
+      "action": "completed vehicle handover",
+      "detail": "Maruti Fronx · Delivery bay 02",
+      "time": "42 min ago",
+      "color": "green"
+    },
+    {
+      "initials": "VS",
+      "name": "Vikram Singh",
+      "action": "created a new enquiry",
+      "detail": "Hyundai Creta · Website",
+      "time": "1 hr ago",
+      "color": "orange"
+    }
+  ]
+}

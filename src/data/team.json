@@ -1,0 +1,47 @@
+[
+  {
+    "name": "Arjun Rao",
+    "role": "Sales Manager",
+    "email": "arjun@saarathimotors.demo",
+    "leads": 42,
+    "target": "78%",
+    "status": "Active",
+    "initials": "AR"
+  },
+  {
+    "name": "Priya Nair",
+    "role": "Senior Sales Executive",
+    "email": "priya@saarathimotors.demo",
+    "leads": 36,
+    "target": "92%",
+    "status": "Active",
+    "initials": "PN"
+  },
+  {
+    "name": "Karan Shah",
+    "role": "Sales Executive",
+    "email": "karan@saarathimotors.demo",
+    "leads": 29,
+    "target": "64%",
+    "status": "Active",
+    "initials": "KS"
+  },
+  {
+    "name": "Rohit Menon",
+    "role": "Bank Partner",
+    "email": "rohit@partner.demo",
+    "leads": 18,
+    "target": "—",
+    "status": "Partner",
+    "initials": "RM"
+  },
+  {
+    "name": "Neha Joshi",
+    "role": "Insurance Partner",
+    "email": "neha@partner.demo",
+    "leads": 24,
+    "target": "—",
+    "status": "Partner",
+    "initials": "NJ"
+  }
+]

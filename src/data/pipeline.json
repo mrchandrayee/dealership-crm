@@ -1,0 +1,56 @@
+[
+  {
+    "id": "OP-001",
+    "customer": "Vikram Singh",
+    "vehicle": "Mahindra XUV 3XO",
+    "stage": "New Lead",
+    "amount": "₹12.4L",
+    "owner": "Arjun Rao",
+    "days": 1
+  },
+  {
+    "id": "OP-002",
+    "customer": "Sneha Reddy",
+    "vehicle": "Kia Seltos",
+    "stage": "Contacted",
+    "amount": "₹15.9L",
+    "owner": "Priya Nair",
+    "days": 2
+  },
+  {
+    "id": "OP-003",
+    "customer": "Amit Verma",
+    "vehicle": "Tata Punch",
+    "stage": "Qualified",
+    "amount": "₹7.8L",
+    "owner": "Karan Shah",
+    "days": 3
+  },
+  {
+    "id": "OP-004",
+    "customer": "Ananya Sharma",
+    "vehicle": "Tata Nexon EV",
+    "stage": "Test Drive",
+    "amount": "₹18.4L",
+    "owner": "Arjun Rao",
+    "days": 1
+  },
+  {
+    "id": "OP-005",
+    "customer": "Rahul Kumar",
+    "vehicle": "Hyundai Creta",
+    "stage": "Finance",
+    "amount": "₹16.75L",
+    "owner": "Priya Nair",
+    "days": 4
+  },
+  {
+    "id": "OP-006",
+    "customer": "Meera Patel",
+    "vehicle": "Maruti Fronx",
+    "stage": "Booking",
+    "amount": "₹9.8L",
+    "owner": "Karan Shah",
+    "days": 2
+  }
+]

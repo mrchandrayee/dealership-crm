@@ -1,0 +1,181 @@
+{
+  "testDrives": [
+    {
+      "id": "TD-208",
+      "customer": "Ananya Sharma",
+      "vehicle": "Tata Nexon EV",
+      "date": "17 Dec 2026",
+      "time": "11:30 AM",
+      "agent": "Arjun Rao",
+      "status": "Confirmed"
+    },
+    {
+      "id": "TD-207",
+      "customer": "Sanjay Rao",
+      "vehicle": "Hyundai Creta",
+      "date": "17 Dec 2026",
+      "time": "12:15 PM",
+      "agent": "Priya Nair",
+      "status": "Pending"
+    },
+    {
+      "id": "TD-206",
+      "customer": "Ritika Das",
+      "vehicle": "Maruti Fronx",
+      "date": "17 Dec 2026",
+      "time": "02:00 PM",
+      "agent": "Karan Shah",
+      "status": "Confirmed"
+    },
+    {
+      "id": "TD-205",
+      "customer": "Kunal Mehta",
+      "vehicle": "Kia Seltos",
+      "date": "18 Dec 2026",
+      "time": "10:30 AM",
+      "agent": "Arjun Rao",
+      "status": "Confirmed"
+    }
+  ],
+  "bookings": [
+    {
+      "id": "BK-094",
+      "customer": "Meera Patel",
+      "vehicle": "Maruti Fronx Alpha",
+      "amount": "₹9,80,000",
+      "paid": "₹50,000",
+      "status": "Booking confirmed",
+      "date": "16 Dec 2026"
+    },
+    {
+      "id": "BK-093",
+      "customer": "Rahul Kumar",
+      "vehicle": "Hyundai Creta SX(O)",
+      "amount": "₹16,75,000",
+      "paid": "₹1,00,000",
+      "status": "Finance pending",
+      "date": "15 Dec 2026"
+    },
+    {
+      "id": "BK-092",
+      "customer": "Pooja Nair",
+      "vehicle": "Tata Nexon EV",
+      "amount": "₹18,40,000",
+      "paid": "₹2,00,000",
+      "status": "Documents pending",
+      "date": "14 Dec 2026"
+    }
+  ],
+  "finance": [
+    {
+      "id": "LN-061",
+      "customer": "Rahul Kumar",
+      "bank": "HDFC Bank",
+      "amount": "₹12,00,000",
+      "status": "Documents submitted",
+      "agent": "Rohit Menon"
+    },
+    {
+      "id": "LN-060",
+      "customer": "Pooja Nair",
+      "bank": "ICICI Bank",
+      "amount": "₹13,50,000",
+      "status": "Under review",
+      "agent": "Asha Kulkarni"
+    },
+    {
+      "id": "LN-059",
+      "customer": "Kunal Mehta",
+      "bank": "SBI",
+      "amount": "₹9,00,000",
+      "status": "Approved",
+      "agent": "Rohit Menon"
+    }
+  ],
+  "insurance": [
+    {
+      "id": "IN-031",
+      "customer": "Meera Patel",
+      "provider": "ICICI Lombard",
+      "vehicle": "Maruti Fronx",
+      "premium": "₹28,450",
+      "status": "Quote shared",
+      "agent": "Neha Joshi"
+    },
+    {
+      "id": "IN-030",
+      "customer": "Rahul Kumar",
+      "provider": "HDFC ERGO",
+      "vehicle": "Hyundai Creta",
+      "premium": "₹34,800",
+      "status": "Policy issued",
+      "agent": "Neha Joshi"
+    },
+    {
+      "id": "IN-029",
+      "customer": "Pooja Nair",
+      "provider": "Bajaj Allianz",
+      "vehicle": "Tata Nexon EV",
+      "premium": "₹31,200",
+      "status": "Documents pending",
+      "agent": "Vivek Rao"
+    }
+  ],
+  "deliveries": [
+    {
+      "id": "DL-018",
+      "customer": "Meera Patel",
+      "vehicle": "Maruti Fronx",
+      "date": "18 Dec 2026",
+      "progress": 75,
+      "tasks": [
+        "Payment verified",
+        "Insurance policy",
+        "Registration documents",
+        "Vehicle inspection"
+      ]
+    },
+    {
+      "id": "DL-017",
+      "customer": "Suresh Babu",
+      "vehicle": "Toyota Hyryder",
+      "date": "16 Dec 2026",
+      "progress": 100,
+      "tasks": [
+        "Payment verified",
+        "Insurance policy",
+        "Registration documents",
+        "Vehicle inspection"
+      ]
+    }
+  ],
+  "services": [
+    {
+      "id": "SV-110",
+      "customer": "Suresh Babu",
+      "vehicle": "Toyota Hyryder",
+      "service": "1st Free Service",
+      "due": "22 Dec 2026",
+      "phone": "00000 00008",
+      "status": "Upcoming"
+    },
+    {
+      "id": "SV-109",
+      "customer": "Pooja Nair",
+      "vehicle": "Tata Nexon EV",
+      "service": "Insurance Renewal",
+      "due": "24 Dec 2026",
+      "phone": "00000 00009",
+      "status": "Reminder due"
+    },
+    {
+      "id": "SV-108",
+      "customer": "Ramesh Gowda",
+      "vehicle": "Hyundai Venue",
+      "service": "Paid Service",
+      "due": "27 Dec 2026",
+      "phone": "00000 00010",
+      "status": "Upcoming"
+    }
+  ]
+}
