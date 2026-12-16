@@ -2,6 +2,7 @@ import type { Metadata } from "next";
 import "./globals.css";
 import "./brand-refinements.css";
 import "./dms-showcase.css";
+import "./unified-dark-theme.css";
 import { CRMProvider } from "@/components/crm-provider";
 
 export const metadata: Metadata = {
