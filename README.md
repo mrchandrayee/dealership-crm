@@ -1,46 +1,38 @@
-# IAPFSAI Dealership CRM — Interactive Demo
+# IAPFSAI DealerOS — Automotive Dealership CRM Demo
 
-A polished, front-end Next.js demo for a multi-tenant automotive dealership CRM. All records are fictional and loaded from local JSON files. No backend, real telephony, CIBIL, banking, insurance, WhatsApp, SMS, or payment integrations are connected.
+A client-facing, responsive Next.js 16 demo for an Indian automotive dealership operating platform. The experience uses fictional JSON data and browser-only interactions; it is not a live production CRM.
 
-## Requirements
+## Product direction
+The demo is organised around the practical Indian dealer workflow: enquiry capture and assignment, customer follow-ups, test drives, quotations/bookings, finance and insurance coordination, stock visibility, delivery and service retention. The interface uses an original IAPFSAI design system informed by public product-category references; it does not reproduce competitor proprietary screens or assets.
+
+## Run
 - Node.js 20.9+
-- npm 10+
+- `npm install`
+- `npm run dev`
+- Open http://localhost:3000
 
-## Run locally
-```bash
-npm install
-npm run dev
-```
-Open http://localhost:3000
+## Demo workspace
+Use the workspace switcher to preview Saarathi Motors and NorthStar Auto sample workspaces. This is a visual tenant preview only; it does not enforce tenant isolation.
 
-## Production build
-```bash
-npm run build
-npm start
-```
-
-## Demo credentials
-No login is required. Use the workspace switcher in the sidebar to preview:
-- Saarathi Motors — automotive dealership workspace
-- NorthStar Auto — second sample tenant
-
-## Demo features
-- Executive overview with KPI cards, funnel, revenue chart and activity feed
-- Leads with search, status filters, add-lead modal and quick status updates
-- Sales pipeline with stage progression
-- Test-drive calendar and appointment booking
-- Vehicle inventory with stock status
-- Bookings and quotation/payment summary
-- Finance applications and bank partner workspace
-- Insurance partner workspace
-- Delivery checklist and handover status
-- Service reminders and customer follow-up
-- Team, roles and permissions overview
-- Reports and configurable workflow settings
-- In-app toast feedback and responsive navigation
+## Interactive demo areas
+- Executive dashboard: KPIs, revenue trend, sales funnel and team activity
+- Leads: search, stage filters, add enquiry and update lead stage
+- Sales pipeline: visual stage board
+- Test drives, vehicle inventory and bookings
+- Finance and insurance partner work queues
+- Delivery readiness checklist and service/renewal reminders
+- Team and partner directory, reports and workspace settings
 
 ## Data
-Editable mock records live in `src/data/*.json`. The UI is deliberately demo-only and uses browser state for interactions. Refreshing the page resets demo edits.
+All demo records are in `src/data/*.json`. Changes made in the UI are held in client state and reset on refresh. Names, phone numbers, amounts and activity records are fictional.
 
-## Important production boundary
-This demo is not production software. Before launch, implement server-side authentication, tenant isolation and authorization, database persistence, audit trails, encrypted document storage, backups, rate limiting, observability, consent management, approved provider integrations and security testing. CIBIL/bank/insurer access requires separate authorisation and integration agreements.
+## Production boundary
+No live authentication, database, server-side tenant isolation, permission enforcement, call/telephony, WhatsApp Business API, SMS, AI voice/chat, CIBIL, bank, insurer, RTO, payment or OEM integrations are connected. Integrations require provider access, authorisation, consent and separate implementation. Do not use demo data as real customer information.
+
+Before production, implement secure authentication, tenant isolation and authorisation, persistent database transactions, audit logs, encrypted document storage, backup/restore, monitoring, rate limiting, privacy/consent workflows and security testing.
+
+## Public product references reviewed
+- Cyepro: https://www.cyepro.com/ and https://www.cyepro.com/features
+- iCRM Automotive Dealers: https://icrm.co/in/automotive-dealers/
+- DriveUp CRM: https://www.driveupdigital.in/driveup-crm
+- Techjockey dealership CRM guide: https://www.techjockey.com/blog/best-dealership-crm-software/
