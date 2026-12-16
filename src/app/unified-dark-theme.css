@@ -1,0 +1,143 @@
+/* DealerOS unified dark theme — bring every workspace screen in line with the DMS Showcase palette. */
+:root{
+  color-scheme:dark;
+  --dealer-bg:#08090d;
+  --dealer-surface:#111219;
+  --dealer-surface-2:#171820;
+  --dealer-line:#292b36;
+  --dealer-text:#f2f0f4;
+  --dealer-muted:#a0a0ad;
+  --dealer-pink:#f43b88;
+  --dealer-pink-soft:#25131e;
+}
+html,body{background:var(--dealer-bg)!important;color:var(--dealer-text)}
+body{background:radial-gradient(ellipse at 78% -10%,rgba(244,59,136,.09),transparent 34%),var(--dealer-bg)!important}
+.app-shell{min-height:100vh;background:var(--dealer-bg);color:var(--dealer-text)}
+.app-shell .main{background:var(--dealer-bg);color:var(--dealer-text)}
+.app-shell .topbar{
+  background:rgba(12,13,19,.94);
+  border-bottom:1px solid var(--dealer-line);
+  color:var(--dealer-text);
+  backdrop-filter:blur(16px);
+}
+.app-shell .crumb{color:#858391}
+.app-shell .crumb b{color:#f2f0f4}
+.app-shell .top-search{background:#111219;border-color:#292b36;color:#a0a0ad}
+.app-shell .top-search input{background:transparent;color:#f2f0f4}
+.app-shell .top-search input::placeholder{color:#777582}
+.app-shell kbd{background:#1b1b24;border-color:#343541;color:#aaa6b2}
+.app-shell .icon-btn,.app-shell .help-btn{color:#a09eaa}
+.app-shell .top-avatar{background:#351a2b;color:#ff8ab8}
+.app-shell .content{background:transparent;color:var(--dealer-text)}
+.app-shell .eyebrow{color:#aaa6b2}
+.app-shell .welcome-row h1{color:#f5f2f6}
+.app-shell .subtitle{color:#a0a0ad}
+.app-shell .welcome-row:after{
+  background:linear-gradient(100deg,#111219,#17121a);
+  border-color:#292b36;
+  color:#f477a9;
+}
+.app-shell .kpi-card,.app-shell .panel{
+  background:linear-gradient(145deg,#14151d,#101117);
+  border:1px solid #292b36;
+  color:#f2f0f4;
+  box-shadow:0 12px 30px rgba(0,0,0,.20);
+}
+.app-shell .kpi-card:hover{box-shadow:0 15px 35px rgba(0,0,0,.34);border-color:#493044}
+.app-shell .kpi-top,.app-shell .panel-head p{color:#a0a0ad}
+.app-shell .kpi-value{color:#f7f3f7}
+.app-shell .kpi-icon{background:#25131e;color:#f43b88;border:1px solid #4b293b}
+.app-shell .k1,.app-shell .k2,.app-shell .k3,.app-shell .k4,.app-shell .k5{background:#25131e;color:#f477a9}
+.app-shell .positive{color:#76d4ae}
+.app-shell .panel-head h3{color:#f2f0f4}
+.app-shell .select-like,.app-shell .more-btn{
+  background:#171820;border:1px solid #343541;color:#c6c1cd;
+}
+.app-shell .chart-legend,.app-shell .chart-note{color:#a0a0ad}
+.app-shell .chart-note{border-color:#292b36}
+.app-shell .note-check{background:#14271f;color:#78d3a9}
+.app-shell .funnel-label span{color:#b0adba}
+.app-shell .funnel-track{background:#292b36}
+.app-shell .funnel-fill{background:linear-gradient(90deg,#f43b88,#a84475)}
+.app-shell .f1{background:#dc4787}.app-shell .f2{background:#be477d}.app-shell .f3{background:#9e456f}
+.app-shell .f4{background:#b24a79}.app-shell .f5{background:#f43b88}
+.app-shell .funnel-footer{border-color:#292b36;color:#aaa6b2}
+.app-shell .funnel-footer b{color:#ff83b3}
+.app-shell th{background:#191a23;color:#f17aaa;border-color:#30313c}
+.app-shell td{background:transparent;color:#c5c1cb;border-color:#292b36}
+.app-shell td b{color:#f0edf2}
+.app-shell tbody tr:hover{background:#191a23}
+.app-shell .customer-cell small,.app-shell .activity-copy small,.app-shell .activity-copy time{color:#898694}
+.app-shell .avatar.tiny{background:#351a2b;color:#ff8ab8}
+.app-shell .source-tag{background:#1b1b24;border:1px solid #363541;color:#c3bfca}
+.app-shell .stage-select{border:1px solid #343541}
+.app-shell .stage-select.slate{background:#22232c;color:#c1bdc8}
+.app-shell .stage-select.blue{background:#172433;color:#8db9ed}
+.app-shell .stage-select.violet{background:#251a2a;color:#e3a2c0}
+.app-shell .stage-select.amber{background:#2a2117;color:#f0bd75}
+.app-shell .stage-select.cyan{background:#17272a;color:#85c9d0}
+.app-shell .stage-select.green{background:#14271f;color:#78d3a9}
+.app-shell .priority.hot{color:#ff8b9d}.app-shell .priority.warm{color:#f0bd75}.app-shell .priority.cold{color:#aaa6b2}
+.app-shell .activity-item{border-color:#292b36}
+.app-shell .activity-copy p{color:#aaa6b2}
+.app-shell .activity-copy p b{color:#f2f0f4}
+.app-shell .avatar.violet,.app-shell .avatar.purple{background:#351a2b;color:#ff8ab8}
+.app-shell .avatar.blue{background:#172433;color:#8db9ed}
+.app-shell .avatar.green{background:#14271f;color:#78d3a9}
+.app-shell .avatar.orange{background:#2a2117;color:#f0bd75}
+.app-shell .text-link{color:#ff83b3}
+.app-shell .filter-pills button{background:#171820;border-color:#343541;color:#aaa6b2}
+.app-shell .filter-pills button.selected{background:#25131e;border-color:#71334f;color:#ff83b3}
+.app-shell .pipeline-col{background:#0e0f15;border-color:#292b36}
+.app-shell .pipeline-col-head{color:#e8e4ec}
+.app-shell .pipeline-col-head b{background:#25232d;color:#c7c2ce}
+.app-shell .op-card,.app-shell .delivery-card,.app-shell .team-card{
+  background:linear-gradient(145deg,#171820,#111219);
+  border-color:#30313c;color:#f2f0f4;
+}
+.app-shell .op-top,.app-shell .op-card p,.app-shell .op-bottom small{color:#9996a2}
+.app-shell .op-card>b,.app-shell .delivery-card h3,.app-shell .team-card h3{color:#f2f0f4}
+.app-shell .op-bottom strong,.app-shell .delivery-card>b{color:#ff83b3}
+.app-shell .status.green{background:#14271f;color:#78d3a9}
+.app-shell .status.amber{background:#2a2117;color:#f0bd75}
+.app-shell .status.blue{background:#172433;color:#8db9ed}
+.app-shell .delivery-card p,.app-shell .team-card p,.app-shell .team-card>small{color:#a0a0ad}
+.app-shell .progress-line{background:#292b36}
+.app-shell .progress-line span{background:linear-gradient(90deg,#f43b88,#a84475)}
+.app-shell .check{border-color:#484653}
+.app-shell .check.done{background:#14271f;border-color:#315a4c;color:#78d3a9}
+.app-shell .team-stats{border-color:#292b36;color:#a0a0ad}
+.app-shell .team-stats b{color:#f2f0f4}
+.app-shell .report-metric{border-color:#292b36;color:#aaa6b2}
+.app-shell .report-metric b{color:#f2f0f4}
+.app-shell .settings-list button{background:transparent;border-color:#292b36;color:#aaa6b2}
+.app-shell .settings-list button:hover{background:#171820}
+.app-shell .settings-list button b{color:#f2f0f4}
+.app-shell .settings-list button small{color:#a0a0ad}
+.app-shell .btn-primary{
+  background:#f43b88;border-color:#f43b88;color:#190811;
+  box-shadow:0 5px 18px rgba(244,59,136,.17);
+}
+.app-shell .btn-primary:hover{background:#ff65a3;border-color:#ff65a3}
+.app-shell .btn-secondary{
+  background:#171820;border-color:#393a46;color:#e2dee7;
+}
+.app-shell .btn-secondary:hover{background:#20212b;border-color:#5a3a4a}
+.app-shell .empty{color:#a0a0ad}
+.app-shell .modal-backdrop{background:rgba(0,0,0,.78);backdrop-filter:blur(5px)}
+.app-shell .modal{background:#111219;border:1px solid #34313b;color:#f2f0f4}
+.app-shell .modal-head h2{color:#f2f0f4}
+.app-shell .modal-head p,.app-shell .modal label{color:#aaa6b2}
+.app-shell .modal input,.app-shell .modal select{
+  background:#0b0c11;border-color:#393a46;color:#f2f0f4;
+}
+.app-shell .modal input::placeholder{color:#777582}
+.app-shell .modal input:focus,.app-shell .modal select:focus{border-color:#f43b88;box-shadow:0 0 0 3px rgba(244,59,136,.14)}
+.app-shell .footer{color:#858391}
+.app-shell .footer span:last-child{color:#aaa6b2}
+.app-shell .toast{background:#171820;border:1px solid #39313d;color:#f2f0f4;box-shadow:0 15px 40px rgba(0,0,0,.5)}
+.app-shell .toast-dot{background:#f43b88;box-shadow:0 0 10px #f43b88}
+@media(max-width:600px){
+  .app-shell .topbar{background:rgba(12,13,19,.97)}
+  .app-shell .welcome-row:after{color:#ff83b3;background:#111219;border-color:#292b36}
+}
