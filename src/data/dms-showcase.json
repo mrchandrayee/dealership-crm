@@ -1,0 +1,293 @@
+{
+  "demoNotice": "Illustrative sample data only. External services are not connected.",
+  "leadSources": [
+    "CarDekho",
+    "CarWale",
+    "91Wheels",
+    "Website",
+    "Meta Lead Ads",
+    "Walk-in",
+    "Phone Call",
+    "Excel Import"
+  ],
+  "branches": [
+    {
+      "name": "Saarathi Motors · Main Showroom",
+      "city": "Bengaluru",
+      "bookings": 64,
+      "target": 70,
+      "enquiries": 418
+    },
+    {
+      "name": "Saarathi Motors · Whitefield",
+      "city": "Bengaluru",
+      "bookings": 49,
+      "target": 80,
+      "enquiries": 376
+    },
+    {
+      "name": "Saarathi Motors · Mysuru",
+      "city": "Mysuru",
+      "bookings": 29,
+      "target": 30,
+      "enquiries": 241
+    }
+  ],
+  "stockAgeing": [
+    {
+      "bucket": "0–30 days",
+      "units": 64
+    },
+    {
+      "bucket": "31–60 days",
+      "units": 21
+    },
+    {
+      "bucket": "61–90 days",
+      "units": 9
+    },
+    {
+      "bucket": "90+ days",
+      "units": 4
+    }
+  ],
+  "roles": [
+    {
+      "role": "Owner / MD",
+      "access": "All branches, MIS, targets, approvals and read-only AI insights"
+    },
+    {
+      "role": "General Manager",
+      "access": "Branch performance, escalations, high-value approvals"
+    },
+    {
+      "role": "Sales Manager",
+      "access": "Team leads, task allocation, discount and booking approvals"
+    },
+    {
+      "role": "Sales Executive",
+      "access": "Assigned leads, calls, follow-ups, test drives and bookings"
+    },
+    {
+      "role": "Bank Partner",
+      "access": "Assigned finance cases and permitted loan documents only"
+    },
+    {
+      "role": "Insurance Partner",
+      "access": "Assigned insurance cases, quotes and policy status only"
+    },
+    {
+      "role": "Accounts / Cashier",
+      "access": "Receipts, vouchers, collections and tax reports"
+    }
+  ],
+  "journey": [
+    {
+      "step": "01",
+      "name": "Enquiry & quotation",
+      "detail": "Capture once, assign an owner, qualify and share an on-road quotation."
+    },
+    {
+      "step": "02",
+      "name": "Follow-up & test drive",
+      "detail": "Tasks, reminders, slot booking, OTP confirmation and vehicle inspection."
+    },
+    {
+      "step": "03",
+      "name": "Booking & approval",
+      "detail": "Booking receipt, discount approval chain and vehicle allotment."
+    },
+    {
+      "step": "04",
+      "name": "Finance & insurance",
+      "detail": "Bank and insurer partner work queues with stage-level status."
+    },
+    {
+      "step": "05",
+      "name": "Invoice & delivery",
+      "detail": "Illustrative GST breakup, payment tracking, checklist and handover challan."
+    },
+    {
+      "step": "06",
+      "name": "RTO & after-sales",
+      "detail": "Temporary/permanent registration, plate handover and service reminders."
+    }
+  ],
+  "approvals": [
+    {
+      "id": "APR-021",
+      "request": "Dealer discount",
+      "customer": "Ananya Sharma",
+      "vehicle": "Tata Nexon EV",
+      "value": 18500,
+      "status": "Pending",
+      "approver": "Sales Manager"
+    },
+    {
+      "id": "APR-020",
+      "request": "Booking cancellation",
+      "customer": "Rahul Kumar",
+      "vehicle": "Hyundai Creta",
+      "value": 50000,
+      "status": "Pending",
+      "approver": "General Manager"
+    },
+    {
+      "id": "APR-019",
+      "request": "Accessories package",
+      "customer": "Meera Patel",
+      "vehicle": "Maruti Fronx",
+      "value": 12000,
+      "status": "Approved",
+      "approver": "Sales Manager"
+    }
+  ],
+  "stock": [
+    {
+      "model": "Tata Nexon EV",
+      "variant": "Empowered+",
+      "colour": "Intensi-Teal",
+      "branch": "Main Showroom",
+      "units": 4,
+      "age": 18,
+      "status": "Available"
+    },
+    {
+      "model": "Hyundai Creta",
+      "variant": "SX(O) Turbo",
+      "colour": "Atlas White",
+      "branch": "Whitefield",
+      "units": 2,
+      "age": 42,
+      "status": "Low stock"
+    },
+    {
+      "model": "Maruti Fronx",
+      "variant": "Alpha 1.0",
+      "colour": "Nexa Blue",
+      "branch": "Mysuru",
+      "units": 8,
+      "age": 67,
+      "status": "Available"
+    },
+    {
+      "model": "Mahindra XUV 3XO",
+      "variant": "AX7L",
+      "colour": "Everest White",
+      "branch": "Main Showroom",
+      "units": 0,
+      "age": 94,
+      "status": "Out of stock"
+    }
+  ],
+  "financeCases": [
+    {
+      "id": "FIN-104",
+      "customer": "Ananya Sharma",
+      "bank": "HDFC Bank",
+      "loan": "₹12,40,000",
+      "status": "Documents pending"
+    },
+    {
+      "id": "FIN-103",
+      "customer": "Rahul Kumar",
+      "bank": "ICICI Bank",
+      "loan": "₹9,80,000",
+      "status": "Credit review"
+    },
+    {
+      "id": "FIN-102",
+      "customer": "Meera Patel",
+      "bank": "SBI",
+      "loan": "₹7,20,000",
+      "status": "Approved"
+    }
+  ],
+  "insuranceCases": [
+    {
+      "id": "INS-084",
+      "customer": "Ananya Sharma",
+      "insurer": "ICICI Lombard",
+      "premium": "₹24,600",
+      "status": "Quote received"
+    },
+    {
+      "id": "INS-083",
+      "customer": "Rahul Kumar",
+      "insurer": "HDFC ERGO",
+      "premium": "₹19,850",
+      "status": "Proposal pending"
+    },
+    {
+      "id": "INS-082",
+      "customer": "Meera Patel",
+      "insurer": "Bajaj Allianz",
+      "premium": "₹22,100",
+      "status": "Policy issued"
+    }
+  ],
+  "rtoCases": [
+    {
+      "id": "RTO-083",
+      "customer": "Meera Patel",
+      "vehicle": "Maruti Fronx Alpha",
+      "temp": "KA03 TC 4821",
+      "permanent": "KA03 MN 4821",
+      "stage": "Smart card handover",
+      "status": "In progress"
+    },
+    {
+      "id": "RTO-082",
+      "customer": "Suresh Babu",
+      "vehicle": "Toyota Hyryder V",
+      "temp": "KA05 TC 1938",
+      "permanent": "KA05 MN 1938",
+      "stage": "Plate handover",
+      "status": "Ready"
+    },
+    {
+      "id": "RTO-081",
+      "customer": "Pooja Nair",
+      "vehicle": "Tata Nexon EV",
+      "temp": "Pending",
+      "permanent": "Pending",
+      "stage": "Document verification",
+      "status": "Documents pending"
+    }
+  ],
+  "service": [
+    {
+      "customer": "Suresh Babu",
+      "vehicle": "Hyundai Venue",
+      "type": "Free service 1",
+      "due": "18 Dec 2026",
+      "channel": "WhatsApp template"
+    },
+    {
+      "customer": "Pooja Nair",
+      "vehicle": "Tata Nexon EV",
+      "type": "Insurance renewal",
+      "due": "24 Dec 2026",
+      "channel": "Call + WhatsApp"
+    },
+    {
+      "customer": "Ramesh Gowda",
+      "vehicle": "Hyundai Venue",
+      "type": "Paid service",
+      "due": "27 Dec 2026",
+      "channel": "Service desk"
+    }
+  ],
+  "aiQuestions": [
+    {
+      "question": "Which branch is behind its booking target?",
+      "answer": "Whitefield is at 61% (49 of 80 bookings). Main Showroom is at 91% and Mysuru is at 97%.",
+      "source": "Illustrative branch booking report · Dec 2026"
+    },
+    {
+      "question": "Which stock is ageing beyond 60 days?",
+      "answer": "Maruti Fronx: 8 units in this sample inventory are aged 67 days. Review demand, transfer or campaign options.",
+      "source": "Illustrative stock ageing register"
+    }
+  ]
+}
