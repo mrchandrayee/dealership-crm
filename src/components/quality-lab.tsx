@@ -29,7 +29,7 @@ const iconFor=(icon:string)=>icon==="phone"?Smartphone:icon==="tablet"?Tablet:Mo
 export default function QualityLab({onNavigate}:{onNavigate:(page:string)=>void}){
  const [persona,setPersona]=useState(personas[0].id);const [suite,setSuite]=useState(0);const [run,setRun]=useState<Run|null>(null);const [runs,setRuns]=useState<Run[]>([]);const [issues,setIssues]=useState<Issue[]>([]);const [issueOpen,setIssueOpen]=useState(false);const [issueTitle,setIssueTitle]=useState("");const [issueDetails,setIssueDetails]=useState("");const [severity,setSeverity]=useState<Issue["severity"]>("Medium");const [tab,setTab]=useState<"plan"|"runs"|"issues">("plan");const [loaded,setLoaded]=useState(false);
  useEffect(()=>{try{const raw=localStorage.getItem(KEY);if(raw){const data=JSON.parse(raw);setRuns(Array.isArray(data.runs)?data.runs:[]);setIssues(Array.isArray(data.issues)?data.issues:[]);setRun(data.activeRun&&typeof data.activeRun==="object"?data.activeRun:null)}}catch{}finally{setLoaded(true)}},[]);
- useEffect(()=>{if(!loaded)return;try{localStorage.setItem(KEY,JSON.stringify({runs,issues,activeRun:run}))}catch{}},[runs,issues,loaded]);
+ useEffect(()=>{if(!loaded)return;try{localStorage.setItem(KEY,JSON.stringify({runs,issues,activeRun:run}))}catch{}},[runs,issues,run,loaded]);
  const currentPersona=personas.find(x=>x.id===persona)||personas[0];const currentSuite=suites[suite];
  const progress=run?Math.round(run.steps.filter(s=>s.result!=="not-run").length/run.steps.length*100):0;
  const totals=useMemo(()=>({passed:runs.reduce((a,r)=>a+r.steps.filter(s=>s.result==="passed").length,0),failed:runs.reduce((a,r)=>a+r.steps.filter(s=>s.result==="failed").length,0),open:issues.filter(i=>i.status!=="Fixed").length}),[runs,issues]);
