@@ -47,3 +47,22 @@
 .app-shell:has(.showcase) .content{max-width:1700px;padding-top:22px;background:#08090d}
 .app-shell:has(.showcase) .main{background:#08090d}
 .app-shell:has(.showcase) .footer{color:#777481}.app-shell:has(.showcase) .footer span:last-child{color:#9994a1}
+
+
+/* Neon glass adaptation for the DMS product tour to match the global workspace. */
+.showcase{
+ --s-pink:#c8ff48!important;--s-bg:#080c0b;--s-card:rgba(17,24,21,.78);
+ --s-card2:rgba(22,31,26,.84);--s-line:rgba(190,255,92,.15);
+ --s-text:#eff6e9;--s-muted:#9aa796;
+ background:radial-gradient(ellipse at 80% 0%,rgba(185,255,62,.10),transparent 36%),#080c0b!important;
+ border-color:rgba(190,255,92,.15)!important;
+}
+.showcase-hero{background:linear-gradient(125deg,rgba(8,13,12,.96),rgba(19,29,22,.9))!important;border-color:var(--s-line)!important}
+.showcase .pink-pulse{background:#c8ff48!important;box-shadow:0 0 14px #c8ff48!important}
+.showcase .hero-overline,.showcase .hero-grid h2 em,.showcase .feature-number{color:#c8ff48!important}
+.showcase .pink-button{background:linear-gradient(135deg,#ddff7b,#adEB38)!important;color:#14200a!important;border-color:rgba(225,255,165,.7)!important;box-shadow:0 0 22px rgba(186,255,56,.15)!important}
+.showcase .feature-card,.showcase .showcase-card,.showcase .tour-tab.active,.showcase .mini-product,.showcase .product-window{
+ background:linear-gradient(145deg,rgba(22,31,26,.82),rgba(12,18,15,.86))!important;
+ border-color:rgba(190,255,92,.15)!important;
+}
+.showcase .tour-tab.active{color:#d9ff83!important;box-shadow:inset 0 -2px #c8ff48!important}
