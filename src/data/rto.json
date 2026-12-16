@@ -1,0 +1,5 @@
+[
+  {"id":"RTO-083","customer":"Meera Patel","vehicle":"Maruti Fronx Alpha","temporaryNumber":"KA03 TC 4821","stage":"Permanent registration","owner":"Saarathi RTO Desk","due":"19 Dec 2026","status":"In progress"},
+  {"id":"RTO-082","customer":"Suresh Babu","vehicle":"Toyota Hyryder V","temporaryNumber":"KA05 TC 1938","stage":"Smart card handover","owner":"Saarathi RTO Desk","due":"16 Dec 2026","status":"Ready for handover"},
+  {"id":"RTO-081","customer":"Pooja Nair","vehicle":"Tata Nexon EV","temporaryNumber":"Pending","stage":"Document verification","owner":"Arjun Rao","due":"20 Dec 2026","status":"Documents pending"}
+]
