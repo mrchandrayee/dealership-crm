@@ -151,7 +151,7 @@ DealerOS should use a provider adapter layer. Business modules call an internal 
 | Cloud document storage | Selected object storage provider | Encrypted document objects and metadata | Object reference, upload/download result | Cloud account, private buckets, IAM, encryption, lifecycle and signed URL policy |
 | AI text/voice | Selected AI model and voice/telephony provider | Minimum required prompt/context, consented call context and task | Draft, summary, transcription or structured output | Provider account, API key, data processing review, model/usage budget, consent and human review policy |
 
-**Provider names above are candidates, not signed partnerships or claims of current connectivity.** The final provider selection depends on Saarathi Motors' existing contracts, transaction volume, required features, geographic coverage, commercial pricing and API eligibility.
+**Provider names above are candidates, not signed partnerships or claims of current connectivity.** The final provider selection depends on the dealership's existing contracts, transaction volume, required features, geographic coverage, commercial pricing and API eligibility.
 
 ### 4.2 Standard API request lifecycle
 
@@ -193,7 +193,7 @@ Each provider should be budgeted using actual account quotations, usage assumpti
 
 ---
 
-## 6. Production SaaS architecture
+## 5. Production SaaS architecture
 
 The target platform should be divided into these layers:
 
@@ -230,7 +230,7 @@ The target platform should be divided into these layers:
 
 ---
 
-## 7. Suggested technology direction
+## 6. Suggested technology direction
 
 The existing prototype uses:
 - Next.js 16 and React 19.
@@ -245,7 +245,7 @@ Do not add a technology or vendor merely for appearance. Each component must sol
 
 ---
 
-## 11. Running the prototype locally
+## 7. Running the prototype locally
 
 ### Requirements
 - Node.js 20.9 or newer
@@ -273,7 +273,7 @@ The project is configured for deployment through its connected Vercel/GitHub wor
 
 ---
 
-## Browser and exploratory testing
+## 8. Browser and exploratory testing
 
 DealerOS includes an in-app **Quality Lab** for persona-driven manual reviews and a Playwright browser suite for repeatable desktop/mobile-web checks.
 
@@ -334,7 +334,7 @@ The Playwright harness is a web adaptation of persona-driven exploration and det
 
 ---
 
-## 12. Official provider and policy references
+## 9. Official provider and policy references
 
 Provider documentation and access requirements change. Confirm the current provider contract, pricing, API version, regional availability and approval process before implementation.
 
@@ -367,10 +367,10 @@ Bank/NBFC, insurer/broker, OEM, marketplace, KYC and RTO access is partner- and 
 
 ---
 
-## 13. Product governance
+## 10. Product governance
 
 - Product owner: **IAPFSAI Technologies Private Limited**.
-- First dealership validation customer: **Saarathi Motors** (subject to agreed pilot scope).
+- Intended users: Dealership owners, managers and operating teams.
 - Product name: **IAPFSAI DealerOS**.
 - Product category: Automotive Dealership Operating Platform / Dealership SaaS.
 - Repository: [github.com/mrchandrayee/dealership-crm](https://github.com/mrchandrayee/dealership-crm).
