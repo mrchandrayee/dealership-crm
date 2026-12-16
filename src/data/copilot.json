@@ -1,0 +1,31 @@
+{
+  "assistant": {
+    "name": "DealerOS Copilot",
+    "mode": "DEMO MODE",
+    "disclaimer": "Suggestions are generated from fictional sample records. Calls, WhatsApp messages and AI generation are simulated locally; no external service is contacted."
+  },
+  "leadQueue": [
+    {"id":"LD-10284","name":"Ananya Sharma","vehicle":"Tata Nexon EV","stage":"Test Drive","priority":"Hot","value":1840000,"owner":"Arjun Rao","lastActivity":"Today, 10:42 AM","intent":"Asked about home charging and delivery timeline","nextBestAction":"Confirm test-drive feedback and share charging installation details","channel":"WhatsApp","confidence":92,"due":"Due now"},
+    {"id":"LD-10283","name":"Rahul Kumar","vehicle":"Hyundai Creta","stage":"Finance","priority":"Hot","value":1675000,"owner":"Priya Nair","lastActivity":"Today, 10:18 AM","intent":"Comparing loan offers and EMI options","nextBestAction":"Share a sample EMI comparison and request preferred tenure","channel":"Phone","confidence":87,"due":"Today"},
+    {"id":"LD-10281","name":"Vikram Singh","vehicle":"Mahindra XUV 3XO","stage":"New Lead","priority":"Hot","value":1240000,"owner":"Arjun Rao","lastActivity":"Yesterday, 06:20 PM","intent":"Requested price and variant availability","nextBestAction":"Call within the first-response window and qualify variant preference","channel":"Phone","confidence":84,"due":"Overdue"},
+    {"id":"LD-10280","name":"Sneha Reddy","vehicle":"Kia Seltos","stage":"Contacted","priority":"Warm","value":1590000,"owner":"Priya Nair","lastActivity":"Yesterday, 05:42 PM","intent":"Wants a comparison of two variants","nextBestAction":"Send a concise feature comparison and invite her to the showroom","channel":"WhatsApp","confidence":79,"due":"Today"},
+    {"id":"LD-10279","name":"Amit Verma","vehicle":"Tata Punch","stage":"Qualified","priority":"Cold","value":780000,"owner":"Karan Shah","lastActivity":"Yesterday, 04:15 PM","intent":"Needs a follow-up after discussing budget","nextBestAction":"Check purchase timeline and confirm a comfortable budget range","channel":"Phone","confidence":63,"due":"Tomorrow"}
+  ],
+  "playbooks": [
+    {"id":"first-response","title":"New enquiry response","description":"Acknowledge interest, qualify needs and offer a next step.","template":"Hi {{name}}, thank you for enquiring about the {{vehicle}} at Saarathi Motors. I’d be happy to help with pricing, variants and availability. Would a quick call or a showroom visit work better for you?"},
+    {"id":"test-drive","title":"Test-drive follow-up","description":"Capture feedback and move a qualified customer towards booking.","template":"Hi {{name}}, thank you for exploring the {{vehicle}} with us. What did you think of the drive? I can also help with your questions on features, charging, finance or delivery timelines."},
+    {"id":"finance","title":"Finance assistance","description":"Offer a transparent, illustrative EMI discussion without promising approval.","template":"Hi {{name}}, I can help you compare indicative finance options for the {{vehicle}}. Please share your preferred down payment and loan tenure, and our finance desk can walk you through the available options. Final terms are subject to lender assessment."},
+    {"id":"re-engage","title":"Re-engage a quiet lead","description":"Reopen the conversation respectfully and ask permission for follow-up.","template":"Hi {{name}}, just checking whether you are still considering the {{vehicle}}. I can share an updated overview or arrange another visit. Please let me know what would be useful, and I’ll follow your preferred timing."}
+  ],
+  "quickPrompts": [
+    "Draft a first response for this enquiry",
+    "Suggest three discovery questions",
+    "Prepare a test-drive follow-up",
+    "Create a finance discussion checklist"
+  ],
+  "insights": [
+    {"label":"Hot opportunities","value":"3","detail":"Prioritise the next customer touch"},
+    {"label":"Indicative pipeline","value":"₹72.5L","detail":"Value across selected queue"},
+    {"label":"Follow-ups due","value":"4","detail":"Based on illustrative demo records"}
+  ]
+}
