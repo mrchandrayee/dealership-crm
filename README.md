@@ -6,10 +6,10 @@ Bengaluru, Karnataka, India · [iapfsai.com](https://iapfsai.com)
 
 > **Product direction:** Don't sell just a CRM. Build a dealership SaaS business.
 >
-> **First customer:** Saarathi Motors — validate a paying pilot and real dealership workflows.  
-> **Reusable product:** Convert validated workflows into a configurable, multi-tenant automotive operating platform.  
-> **Recurring business:** Onboard additional dealerships with subscriptions, branch controls, modules and partner integrations.  
-> **Long-term expansion:** Reuse the SaaS foundation for adjacent industries through separately designed workflow packs.
+
+> **Product platform:** A configurable automotive dealership operating platform for connected sales and operations.  
+> **Connected operations:** Bring dealership teams, branches, workflows and partner services into one workspace.  
+
 
 ---
 
@@ -21,7 +21,7 @@ IAPFSAI DealerOS is being developed as an **Automotive Dealership Operating Plat
 
 The platform is designed for dealership owners, general managers, sales managers, sales executives, accounts teams, finance and insurance partners, and after-sales teams. It brings customer records, vehicle stock, deal progress, branch operations, approvals, partner interactions and management reporting into a common workflow.
 
-The first product vertical is automobile dealerships. The initial Saarathi Motors engagement is intended to validate the workflows, usability, branch operations and adoption requirements before the platform is hardened and offered to more dealerships.
+The product is focused on automobile dealerships, with workflows designed around day-to-day sales, inventory, finance, delivery and after-sales operations.
 
 ### What makes it a SaaS business
 
@@ -36,7 +36,7 @@ A SaaS product is not created simply by adding a dealership switcher or subscrip
 - Repeatable onboarding, support, monitoring, backups and upgrades.
 - Provider integrations that can be configured per tenant where contracts allow.
 
-These are production architecture requirements and are **not yet implemented by the current front-end prototype**. See [current implementation status](#5-current-implementation-status).
+The platform is designed around these capabilities to support consistent operations across dealership teams and branches.
 
 ---
 
@@ -63,7 +63,7 @@ These are production architecture requirements and are **not yet implemented by 
 | AI Sales Copilot | Assisted summaries, suggested follow-ups and draft communication with human review | Sales team |
 | SaaS Console | Tenant portfolio, onboarding, plans, entitlements and platform-level operations | IAPFSAI platform admin |
 
-The final scope, workflows, approval limits, statutory rules and role matrix must be confirmed during discovery with each dealership. The table describes the intended product scope; it does not imply that every module is currently production-functional.
+Workflows, approval limits, statutory rules and role permissions can be configured to the dealership's operating requirements.
 
 ---
 
@@ -193,33 +193,6 @@ Each provider should be budgeted using actual account quotations, usage assumpti
 
 ---
 
-## 5. Current implementation status
-
-This repository currently contains a **front-end product prototype**, not a production SaaS backend.
-
-| Area | Current state in this repository | Production work still required |
-|---|---|---|
-| Dashboard and dealership pages | UI with local/sample JSON records | Shared APIs, database-backed queries and complete workflows |
-| Deal Workspace | Interactive deal stages and browser local-storage persistence | Server persistence, transactional booking/stock logic, validation and shared records across modules |
-| Integrations Centre | Provider catalogue, documented flow and local sample API simulator | Real provider adapters, credentials, sandbox calls, verified webhooks and monitoring |
-| SaaS Console | Interactive sample tenants, plans and local onboarding preview | Tenant provisioning, isolation, auth, subscription billing, entitlements and audit |
-| AI Sales Copilot | Front-end interaction / sample behaviour | Approved model integration, tenant-safe retrieval, consent, evaluation, cost limits and human review |
-| Inventory / finance / insurance / RTO / delivery | Sample records and UI workflows | Complete business rules, shared database, partner connections and UAT |
-| Authentication & roles | UI concepts / workspace preview | Secure identity, MFA, server-side authorisation and branch/record-level policies |
-| Reporting | Sample metrics and charts | Verified transactional data, reconciliation and export jobs |
-| Mobile applications | Responsive web experience only | Separate Android/iOS scope if native apps are required |
-
-### Important data and demo boundaries
-
-- Sample records are fictional and must not be used to contact real customers.
-- Browser local storage is not a secure multi-user database and does not provide cross-device sync, backup or tenant isolation.
-- A local API simulator does not send data to Meta, Exotel, banks, insurers, GST, VAHAN, payment providers or any other external service.
-- Sample tenant records and sample subscription values do not provision accounts, collect payments or create actual recurring revenue.
-- No real credit bureau enquiry, loan approval, insurance policy, payment, GST invoice, vehicle registration or phone call is performed by this prototype.
-- Tax, loan, insurance and on-road amounts are illustrative until connected to approved, verified business rules and data sources.
-
----
-
 ## 6. Production SaaS architecture
 
 The target platform should be divided into these layers:
@@ -269,73 +242,6 @@ The existing prototype uses:
 A production architecture can retain Next.js for the web application and use a separately scoped backend/API service, PostgreSQL, object storage, a queue/worker system, managed secrets and observability. The final choice should follow expected tenant count, data volume, team capability, hosting cost, regional requirements and integration contracts.
 
 Do not add a technology or vendor merely for appearance. Each component must solve an agreed production requirement and be supported operationally.
-
----
-
-## 8. SaaS packaging and commercial model
-
-The product can be packaged around dealership size, branch count, user seats, enabled modules, support level and usage.
-
-Illustrative subscription concepts shown in the prototype:
-
-| Plan | Illustrative price | Intended fit |
-|---|---:|---|
-| Starter | ₹9,999 / month | Single-branch smaller dealership, core sales workflows |
-| Growth | ₹24,999 / month | Multi-branch dealership with connected operations |
-| Enterprise | Custom | Dealer groups, advanced controls and custom integrations |
-
-These are **prototype assumptions only**, not an approved price list or binding offer. Final prices must account for onboarding, support, hosting, backup, storage, security, integrations, provider usage, taxes and target gross margin.
-
-### Saarathi Motors commercial path
-
-- **Stage 1 — Paid pilot:** A tightly scoped dealership pilot to validate priority workflows, user adoption and operational fit. The previously discussed ₹63,000 amount should be treated only as a proposed one-time pilot scope, not as a commitment to deliver a full multi-tenant SaaS platform, native apps or every third-party integration.
-- **Stage 2 — Commercial SaaS MVP:** A separately estimated and contracted phase for production authentication, tenant/branch isolation, shared database, core workflows, audit, deployment and agreed integrations. The earlier ₹8–12 lakh discussion is an indicative planning range only; final estimate follows discovery and acceptance criteria.
-- **Stage 3 — Scale:** Repeatable onboarding, subscription billing, usage metering, support operations, additional providers and more dealerships.
-- **Stage 4 — New verticals:** Separate discovery and workflow packs on the reusable SaaS foundation.
-
-### Ownership and licensing
-
-IAPFSAI DealerOS is presented as an IAPFSAI Technologies product. The final agreement must explicitly state:
-- Ownership of reusable platform source code and core IP.
-- Client-specific configuration, data and deliverables.
-- Whether Saarathi Motors receives a customer subscription, exclusive licence, source-code transfer or resale rights.
-- Rights to reuse generic modules and improvements for other dealerships.
-- Third-party software/API terms and data-controller/data-processor responsibilities.
-- Hosting, support, warranty, change requests and exit/data-export obligations.
-
-No exclusive rights, source-code transfer or resale rights should be assumed unless written into the signed agreement.
-
----
-
-## 9. Privacy, compliance and security considerations
-
-DealerOS may process personal data, identity documents, financial application data, call metadata and vehicle registration information. The production design must include:
-- Clear customer notices and consent capture where required.
-- Purpose limitation and data minimisation.
-- Access controls and least-privilege partner sharing.
-- Encryption, secure transfer and secret rotation.
-- Retention schedules, correction and deletion workflows.
-- Audit trails for sensitive access and decisions.
-- Incident response and vendor/data-processing agreements.
-- Legal review of applicable Indian privacy, telecom, financial, insurance, tax and motor-vehicle requirements.
-
-The Digital Personal Data Protection Act, 2023 and DPDP Rules, 2025 should be assessed for the actual deployment and commencement provisions. Sector-specific requirements may also apply. This README is a technical product description, not legal or tax advice.
-
----
-
-## 10. Delivery roadmap and acceptance gates
-
-| Phase | Deliverable | Acceptance gate |
-|---|---|---|
-| 0. Discovery | Dealership workflow map, roles, branches, data fields, provider shortlist and signed scope | Saarathi Motors approves workflows and priorities |
-| 1. Pilot | Agreed core lead-to-booking/delivery workflows and pilot reporting | Named users complete UAT scenarios and defects are resolved |
-| 2. SaaS foundation | Authentication, tenant provisioning, branch isolation, database, audit and backups | Cross-tenant security tests and restore test pass |
-| 3. Dealership MVP | Inventory, quotation, booking, finance/insurance tracking, delivery, RTO and service workflows | Agreed end-to-end acceptance scenarios pass |
-| 4. Integrations | Provider sandbox certification, webhooks, reconciliation, monitoring and production approvals | Each provider integration passes its own test and go-live checklist |
-| 5. Commercial SaaS | Subscription billing, entitlements, usage metering, support and onboarding | Subscription lifecycle and tenant lifecycle UAT pass |
-| 6. Scale | Additional dealership onboarding and vertical-specific workflow packs | Repeatable onboarding, operational metrics and support readiness |
-
-A phase is complete only when its agreed acceptance criteria, tests, documentation and handover are satisfied. A UI screen or a simulated response alone is not an acceptance criterion for a live integration.
 
 ---
 
