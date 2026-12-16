@@ -1,0 +1,5 @@
+[
+  {"id":"APR-021","type":"Booking discount","customer":"Ananya Sharma","vehicle":"Tata Nexon EV","requestedBy":"Arjun Rao","amount":"₹18,500","submitted":"Today, 10:42 AM","status":"Pending manager approval"},
+  {"id":"APR-020","type":"Booking cancellation","customer":"Rahul Kumar","vehicle":"Hyundai Creta","requestedBy":"Priya Nair","amount":"₹50,000 refund","submitted":"Today, 09:18 AM","status":"Pending finance review"},
+  {"id":"APR-019","type":"Free accessories","customer":"Meera Patel","vehicle":"Maruti Fronx","requestedBy":"Karan Shah","amount":"₹12,000","submitted":"Yesterday, 04:35 PM","status":"Approved"}
+]
