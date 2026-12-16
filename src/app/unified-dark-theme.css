@@ -453,7 +453,7 @@ body{background:#080c0b!important;color:var(--text)!important}
 .copilot-hero-copy{position:relative;z-index:1;max-width:700px}
 .copilot-kicker,.section-kicker{font-size:9px;font-weight:850;letter-spacing:1.5px;color:#c8ff48}
 .neon-pulse{display:inline-block;width:7px;height:7px;margin-right:7px;border-radius:50%;background:#c8ff48;box-shadow:0 0 12px #c8ff48}
-.demo-chip{margin-left:9px;padding:4px 7px;border:1px solid rgba(200,255,72,.25);border-radius:5px;color:#d7e7c5;background:rgba(200,255,72,.07);font-size:8px;letter-spacing:.8px}
+.workspace-chip{margin-left:9px;padding:4px 7px;border:1px solid rgba(200,255,72,.25);border-radius:5px;color:#d7e7c5;background:rgba(200,255,72,.07);font-size:8px;letter-spacing:.8px}
 .copilot-hero h2{margin:17px 0 9px;font-size:clamp(25px,3vw,39px);line-height:1.1;letter-spacing:-1.35px;color:#f3f7ef}
 .copilot-hero h2 em{font-style:normal;color:#c8ff48}
 .copilot-hero-copy>p{max-width:620px;margin:0;color:#aab5a5;font-size:12px;line-height:1.75}
@@ -513,8 +513,8 @@ body{background:#080c0b!important;color:var(--text)!important}
 .copilot-draft:focus{border-color:rgba(200,255,72,.55);box-shadow:0 0 0 3px rgba(200,255,72,.07)}
 .copilot-draft::placeholder{color:#71806d}
 .composer-actions{display:flex;gap:8px;flex-wrap:wrap;margin-top:10px}
-.demo-footnote{display:flex;align-items:flex-start;gap:6px;margin:12px 0 0;color:#91a08a;font-size:9px;line-height:1.5}
-.demo-footnote svg{flex:0 0 auto;color:#c8ff48}
+.action-note{display:flex;align-items:flex-start;gap:6px;margin:12px 0 0;color:#91a08a;font-size:9px;line-height:1.5}
+.action-note svg{flex:0 0 auto;color:#c8ff48}
 .playbook-grid{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:12px}
 .playbook-card{padding:19px}
 .playbook-icon{width:35px;height:35px;display:grid;place-items:center;border-radius:10px;background:rgba(200,255,72,.1);color:#d9ff8d}
