@@ -14,9 +14,9 @@ const steps:Stage[]=["New enquiry","Contacted","Test drive","Quotation","Booked"
 const rupees=(v:number)=>"₹"+new Intl.NumberFormat("en-IN").format(v);
 const now=()=>new Date().toLocaleString("en-IN",{day:"2-digit",month:"short",hour:"2-digit",minute:"2-digit"});
 export default function DealWorkspace(){
- const [deals,setDeals]=useState<Deal[]>(seed);const [selected,setSelected]=useState(seed[0].id);const [query,setQuery]=useState("");const [tab,setTab]=useState<"journey"|"quote"|"finance"|"delivery"|"history">("journey");const [showNew,setShowNew]=useState(false);const [form,setForm]=useState({name:"",phone:"",vehicle:"Tata Nexon EV",branch:"Bengaluru Central",source:"Website"});const [toast,setToast]=useState("");
- useEffect(()=>{try{const raw=localStorage.getItem("dealeros-deals-v1");if(raw){const parsed=JSON.parse(raw) as Deal[];if(Array.isArray(parsed)&&parsed.length){setDeals(parsed);setSelected(parsed[0].id)}}}catch{}},[]);
- useEffect(()=>{try{localStorage.setItem("dealeros-deals-v1",JSON.stringify(deals))}catch{}},[deals]);
+ const [deals,setDeals]=useState<Deal[]>(seed);const [selected,setSelected]=useState(seed[0].id);const [query,setQuery]=useState("");const [tab,setTab]=useState<"journey"|"quote"|"finance"|"delivery"|"history">("journey");const [showNew,setShowNew]=useState(false);const [form,setForm]=useState({name:"",phone:"",vehicle:"Tata Nexon EV",branch:"Bengaluru Central",source:"Website"});const [toast,setToast]=useState("");const [loaded,setLoaded]=useState(false);
+ useEffect(()=>{try{const raw=localStorage.getItem("dealeros-deals-v1");if(raw){const parsed=JSON.parse(raw) as Deal[];if(Array.isArray(parsed)&&parsed.length){setDeals(parsed);setSelected(parsed[0].id)}}}catch{}finally{setLoaded(true)}},[]);
+ useEffect(()=>{if(!loaded)return;try{localStorage.setItem("dealeros-deals-v1",JSON.stringify(deals))}catch{}},[deals,loaded]);
  const active=deals.find(x=>x.id===selected)||deals[0];
  const visible=useMemo(()=>deals.filter(d=>(d.name+" "+d.id+" "+d.vehicle+" "+d.phone).toLowerCase().includes(query.toLowerCase())),[deals,query]);
  const update=(patch:Partial<Deal>,title:string,detail:string)=>{if(!active)return;setDeals(ds=>ds.map(d=>d.id===active.id?{...d,...patch,history:[{at:now(),title,detail},...d.history]}:d));setToast(title);window.setTimeout(()=>setToast(""),2200)};
