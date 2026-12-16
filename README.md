@@ -367,6 +367,65 @@ The project is configured for deployment through its connected Vercel/GitHub wor
 
 ---
 
+## Browser and exploratory testing
+
+DealerOS includes an in-app **Quality Lab** for persona-driven manual reviews and a Playwright browser suite for repeatable desktop/mobile-web checks.
+
+### Quality Lab
+
+Open **Quality Lab** from the application sidebar. Select a persona (busy showroom executive, dealership owner, low-vision user, keyboard-only operator, Hindi-first staff member or sales manager), choose a workflow suite, and open the relevant product area. Mark each expected outcome as Pass, Fail or Blocked. Save a run, file issues and export a JSON quality report.
+
+Manual test runs and issue notes are stored in the current browser's local storage. They are not shared with other users or devices and are not automatically uploaded to IAPFSAI.
+
+Personas describe testing constraints. The in-app persona selector is not a device emulator. For actual viewport/browser emulation use Playwright projects below; for native iOS/Android app binaries use a separate mobile test harness.
+
+### Playwright end-to-end suite
+
+The repository includes repeatable tests for:
+- Guided test navigation and lead creation.
+- Customer deal stage changes and activity history.
+- Integrations Centre and SaaS Console navigation.
+- Quality Lab scenario recording.
+- Mobile-sized browser layout and dialog usability.
+
+Install dependencies and browser binaries:
+
+```bash
+npm install
+npx playwright install chromium webkit
+```
+
+Run against the local development server (Playwright starts it automatically):
+
+```bash
+npm run test:e2e
+```
+
+Run with a visible browser or interactive test runner:
+
+```bash
+npm run test:e2e:headed
+npm run test:e2e:ui
+```
+
+Run against an existing staging/preview deployment:
+
+```bash
+BASE_URL=https://your-preview.example.com npm run test:e2e
+```
+
+The default projects exercise desktop Chromium, Pixel 7-sized Chromium and iPhone-sized WebKit. Playwright saves traces, screenshots and video for failed tests under ignored output folders; open the HTML report with:
+
+```bash
+npm run test:e2e:report
+```
+
+These tests use local sample records. They must not perform real customer outreach, payments, lender submissions, insurance issuance or statutory registrations. Do not point test runs at systems or data you are not authorised to test.
+
+The Playwright harness is a web adaptation of persona-driven exploration and deterministic replay ideas from [mobile-agent-testers](https://github.com/pierridotite/mobile-agent-testers) and [web-agent-testers](https://github.com/pierridotite/web-agent-testers). The original projects are MIT-licensed. This repository uses its own DealerOS test scenarios and does not bundle their mobile-agent runner or claim that the AI-agent runs have been executed here.
+
+---
+
 ## 12. Official provider and policy references
 
 Provider documentation and access requirements change. Confirm the current provider contract, pricing, API version, regional availability and approval process before implementation.
