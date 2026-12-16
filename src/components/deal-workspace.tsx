@@ -1,7 +1,7 @@
 "use client";
 
 import { useEffect, useMemo, useState } from "react";
-import { Activity, ArrowRight, BadgeCheck, CalendarDays, CarFront, Check, CheckCircle2, ChevronRight, ClipboardCheck, Clock3, FileText, IndianRupee, Plus, Search, ShieldCheck, Truck, UserRound, Wallet } from "lucide-react";
+import { Activity, ArrowRight, BadgeCheck, CalendarDays, CarFront, CheckCircle2, ClipboardCheck, FileText, Plus, Search, ShieldCheck, Truck, UserRound, Wallet } from "lucide-react";
 
 type Stage = "New enquiry"|"Contacted"|"Test drive"|"Quotation"|"Booked"|"Finance"|"Ready for delivery"|"Delivered"|"Service";
 type Deal = {id:string;name:string;phone:string;email:string;vehicle:string;variant:string;source:string;branch:string;owner:string;stage:Stage;value:number;priority:"Hot"|"Warm"|"Cold";created:string;notes:string;testDrive?:string;quote?:number;discount?:number;bookingAmount?:number;financeStatus?:string;deliveryDate?:string;registration?:string;serviceDue?:string;history:{at:string;title:string;detail:string}[]};
