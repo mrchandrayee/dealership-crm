@@ -52,6 +52,8 @@ test.describe("DealerOS customer-facing prototype", () => {
     await page.getByRole("button", { name: /Low-vision team member/ }).click();
     await page.getByRole("button", { name: /Responsive & accessibility review/ }).click();
     await page.getByRole("button", { name: /Start this test/ }).click();
+    await expect(page.getByRole("heading", { name: /Good evening/ })).toBeVisible();
+    await page.getByRole("button", { name: "Quality Lab", exact: true }).click();
     await expect(page.getByText(/Active test/)).toBeVisible();
     await page.getByRole("button", { name: "Pass", exact: true }).first().click();
     await expect(page.getByText("25% reviewed")).toBeVisible();
