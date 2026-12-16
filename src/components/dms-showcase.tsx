@@ -15,7 +15,8 @@ export default function DMSShowcase() {
   const [approved,setApproved] = useState<Record<string,string>>({});
   const [selectedQuestion,setSelectedQuestion] = useState(0);
   const [whatsAppSent,setWhatsAppSent] = useState(false);
-  const [taskDone,setTaskDone] = useState(false);\n  const [callSimulation,setCallSimulation] = useState(false);
+  const [taskDone,setTaskDone] = useState(false);
+  const [callSimulation,setCallSimulation] = useState(false);
   const [branch,setBranch] = useState("All branches");
   const [role,setRole] = useState("Owner / MD");
   const branchRows = useMemo(()=>branch==="All branches"?data.branches:data.branches.filter(x=>x.name.includes(branch)),[branch]);
