@@ -3,6 +3,7 @@
 import { useMemo, useState } from "react";
 import { Activity, ArrowRight, BadgeCheck, Banknote, BellRing, Building2, CalendarCheck, CarFront, Check, CheckCircle2, ChevronRight, CircleDollarSign, ClipboardCheck, Clock3, FileCheck2, FileText, Gauge, Headphones, IndianRupee, MessageCircle, Package, PhoneCall, ScanFace, Search, ShieldCheck, Sparkles, Target, Truck, Users, Wallet, Wrench, XCircle } from "lucide-react";
 import data from "@/data/dms-showcase.json";
+import DMSShowcaseTabs from "./dms-showcase-tabs";
 
 type Tab = "journey" | "operations" | "control" | "ai";
 const money = (n:number) => "₹" + new Intl.NumberFormat("en-IN").format(n);
@@ -34,9 +35,9 @@ export default function DMSShowcase() {
       <div className="hero-proof"><span><b>08</b> lead channels</span><i/><span><b>06</b> journey stages</span><i/><span><b>07</b> access roles</span><i/><span><b>03</b> sample branches</span></div>
     </div>
 
-    <div className="showcase-tabs">
+    <DMSShowcaseTabs>
       {([["journey","01","Sales journey"],["operations","02","Dealer operations"],["control","03","Group control"],["ai","04","AI & mobile"]] as [Tab,string,string][]).map(([id,n,label])=><button key={id} className={tab===id?"active":""} onClick={()=>setTab(id)}><small>{n}</small>{label}<ChevronRight size={14}/></button>)}
-    </div>
+    </DMSShowcaseTabs>
     <div className="showcase-section-head"><div><div className="section-kicker">PRODUCT WALKTHROUGH <span>/ {tab.toUpperCase()}</span></div><h2>{sectionTitle}</h2><p>{sectionSub}</p></div><span className="sample-pill"><i/> FICTIONAL DEMO RECORDS</span></div>
 
     {tab==="journey" && <>
